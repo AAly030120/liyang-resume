@@ -782,6 +782,10 @@
     .skill-bar-fill.green  { background: linear-gradient(90deg, var(--green), #34D399); }
     .skill-bar-fill.purple { background: linear-gradient(90deg, var(--purple), var(--pink)); }
     .skill-bar-fill.orange { background: linear-gradient(90deg, var(--orange), #FBBF24); }
+    .skill-bar-fill.cyan   { background: linear-gradient(90deg, #0891B2, #22D3EE); }
+    .skill-bar-fill.indigo { background: linear-gradient(90deg, #4338CA, #818CF8); }
+    .projects-subtitle { color: #4B5563; }
+    [data-theme="dark"] .projects-subtitle { color: #A9B4C2; }
 
     .skill-bar-detail { font-size: 12.5px; color: var(--text-2); margin-top: 8px; line-height: 1.6; }
 
@@ -915,9 +919,7 @@
     .project-card[data-project="project5"] .project-cover { background: linear-gradient(135deg, var(--purple), #7C3AED); }
     .project-card[data-project="project6"] .project-cover { background: linear-gradient(135deg, var(--indigo), #4338CA); }
     .project-card[data-project="project1"] .project-cover { background: linear-gradient(135deg, var(--green), #059669); }
-    .project-card[data-project="project2"] .project-cover { background: linear-gradient(135deg, var(--orange), #D97706); }
     .project-card[data-project="project3"] .project-cover { background: linear-gradient(135deg, #3B82F6, #1D4ED8); }
-    .project-card[data-project="project4"] .project-cover { background: linear-gradient(135deg, #F97316, #EA580C); }
 
     .project-body { padding: 18px; }
     .project-title { font-size: 15px; font-weight: 700; margin-bottom: 8px; }
@@ -1733,8 +1735,8 @@
        ============================================= */
     /* —— V12: 首屏价值主张钩子 —— */
     .hero-hook {
-        display: block; width: fit-content; max-width: 100%; margin: 6px 0 8px;
-        padding: 9px 18px; border-radius: 14px; text-align: left; line-height: 1.7;
+        display: block; width: fit-content; max-width: 100%; margin: 6px auto 8px;
+        padding: 9px 18px; border-radius: 999px; text-align: center; line-height: 1.7;
         font-size: 14px; font-weight: 700; letter-spacing: .2px; color: #fff;
         background: linear-gradient(135deg, rgba(59,130,246,.16), rgba(139,92,246,.16));
         border: 1px solid rgba(99,102,241,.35);
@@ -1880,9 +1882,10 @@
 
                 <div class="hero-meta">
                     <span>实习时间：<strong>最早到岗两周内 · 全勤 · 可持续6个月以上</strong></span>
+                    <span>联系方式：<strong>172-6761-7588 · llya3120@163.com · 深圳·广州</strong></span>
                 </div>
 
-                <div class="hero-hook">具备C端产业化产品· B端软硬件一体产品实习经验<br>掌握策略产品、会员增收、RAG、Agent的迭代与试点验证经验<br>vibecoding落地两个AI项目</div>
+                <div class="hero-hook">具备C端产业化产品· B端软硬件一体产品实习经验<br>掌握策略产品、会员增收、RAG、Agent的迭代与试点验证经验</div>
 
                 <p class="hero-slogan" id="heroSlogan"></p>
 
@@ -1895,20 +1898,6 @@
                     </button>
                 </div>
 
-                <div class="hero-contacts">
-                    <span class="hero-contact-item">
-                        <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-                        172-6761-7588
-                    </span>
-                    <span class="hero-contact-item">
-                        <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
-                        llya3120@163.com
-                    </span>
-                    <span class="hero-contact-item">
-                        <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                        广州
-                    </span>
-                </div>
             </div>
         </div>
 
@@ -1923,39 +1912,23 @@
                     <div class="about-grid">
                         <div class="about-block">
                             <div class="about-block-title" style="color:var(--blue);">学术背景</div>
-                            <p class="about-block-text"><span class="about-highlight">华南理工大学工业工程与管理硕士研究生（推免）</span>；工科背景，具备 <span class="about-highlight">C 端商业化产品、B 端 AI 产品落地</span> 实践经验，掌握 <span class="about-highlight">策略产品、会员增收、RAG、Agent</span> 的迭代与试点验证经验。</p>
+                            <p class="about-block-text"><span class="about-highlight">华南理工大学工业工程与管理硕士研究生（推免）</span>；工科背景，具备 <span class="about-highlight">C 端商业化产品、B 端软硬件 AI 产品落地</span> 实践经验，掌握 <span class="about-highlight">策略产品、会员增收、RAG、Agent</span> 的迭代与验证经验。</p>
                         </div>
                         <div class="about-block">
                             <div class="about-block-title" style="color:var(--green);">核心优势</div>
                             <p class="about-block-text">拥有 <span class="about-highlight">竞品调研、业务需求拆解、PRD 输出、埋点设计、数据分析、BadCase 归因迭代、Prompt 设计、Figma 交互设计</span> 能力。</p>
                         </div>
                         <div class="about-block">
-                            <div class="about-block-title" style="color:var(--purple);">技术能力</div>
-                            <p class="about-block-text">熟练运用 <span class="about-highlight">Python、SQL</span> 开展数据治理，<span class="about-highlight">Tableau、Power BI</span> 进行可视化，<span class="about-highlight">draw.io</span> 拆解业务流程。</p>
+                            <div class="about-block-title" style="color:var(--orange);">产品能力</div>
+                            <p class="about-block-text"><span class="about-highlight">Figma、Xmind、PRD、draw.io 泳道图、埋点设计</span>、用户访谈、问卷调研、竞品分析、跨部门沟通。</p>
                         </div>
                         <div class="about-block">
-                            <div class="about-block-title" style="color:var(--orange);">产品能力</div>
-                            <p class="about-block-text">熟练使用 <span class="about-highlight">Figma、Xmind、draw.io 泳道图、埋点设计</span>，具备用户访谈、问卷调研、竞品分析与跨部门沟通能力。</p>
+                            <div class="about-block-title" style="color:var(--blue);">数据思维能力</div>
+                            <p class="about-block-text"><span class="about-highlight">Python、MySQL、Tableau、Power BI、Excel 高级函数</span>，可独立完成收益看板数据可视化分析。</p>
                         </div>
-                    </div>
-                </div>
-                <div class="bento-card bento-w6" data-aos="fade-up" data-aos-delay="60">
-                    <div style="display:flex;align-items:center;gap:10px;margin-bottom:18px;">
-                        <span style="font-size:22px;">🛠</span>
-                        <span style="font-size:15px;font-weight:800;color:var(--text);letter-spacing:0.5px;">基本技能</span>
-                    </div>
-                    <div class="about-grid">
-                        <div class="about-block" style="border-left:4px solid var(--blue);">
-                            <div class="about-block-title" style="color:var(--text);">产品工具</div>
-                            <p class="about-block-text"><span class="about-highlight">Figma、Xmind、PRD、draw.io 泳道图、埋点设计</span>、用户访谈、问卷调研、竞品分析、跨部门沟通</p>
-                        </div>
-                        <div class="about-block" style="border-left:4px solid var(--green);">
-                            <div class="about-block-title" style="color:var(--text);">数据分析</div>
-                            <p class="about-block-text"><span class="about-highlight">Python、MySQL、Tableau、Power BI、Excel 高级函数</span>，可独立完成收益看板数据可视化分析</p>
-                        </div>
-                        <div class="about-block" style="border-left:4px solid var(--purple);">
-                            <div class="about-block-title" style="color:var(--text);">AI 大模型能力</div>
-                            <p class="about-block-text">熟悉 <span class="about-highlight">ChatGPT、Workbuddy、Trae、Cursor、Coze、Dify</span> 等 AI 低代码平台；掌握 <span class="about-highlight">大模型、RAG、Agent 智能体</span>原理；具备 <span class="about-highlight">大模型评测、BadCase 归因迭代、Prompt 设计</span>能力，能将业务诉求转化为结构化产品迭代方案</p>
+                        <div class="about-block">
+                            <div class="about-block-title" style="color:var(--purple);">AI 大模型能力</div>
+                            <p class="about-block-text">熟悉 <span class="about-highlight">ChatGPT、Workbuddy、Trae、Cursor、Coze、Dify</span> 等 AI 低代码平台；掌握 <span class="about-highlight">大模型、RAG、Agent 智能体</span>原理；具备 <span class="about-highlight">大模型评测、BadCase 归因迭代、Prompt 设计</span>能力，能将业务诉求转化为结构化产品迭代方案。</p>
                         </div>
                     </div>
                 </div>
@@ -2066,20 +2039,6 @@
                     </div>
                 </div>
 
-                <!-- 中建三局（第四段实习） -->
-                <div class="tl-item">
-                    <div class="tl-date-col"><div class="tl-date-text">2024.07<br>—<br>2024.09</div></div>
-                    <div class="tl-dot-col"><div class="tl-dot" style="background:var(--orange);box-shadow:0 0 0 2px var(--orange);"></div></div>
-                    <div class="tl-card orange">
-                        <div class="tl-title">数据分析岗 / 项目经理助理实习生</div>
-                        <div class="tl-org">中建三局第二工程有限公司 <span class="tl-org-tag">项目管理 / 数据分析</span></div>
-                        <ul class="tl-list">
-                            <li><strong>需求分析与流程梳理：</strong>协助项目经理与多方沟通，绘制泳道图、网络图厘清各方职责</li>
-                            <li><strong>数据监控与进度管理：</strong>用 SQL、Tableau、Power BI 处理数据并可视化，识别 <span class="result-highlight">2 项进度偏差</span></li>
-                            <li><strong>成本控制：</strong>运用 CPM 关键路径法编制全周期项目计划，成本控制在预算 <span class="result-highlight">98% 以内</span></li>
-                        </ul>
-                    </div>
-                </div>
 
             </div>
         
@@ -2155,7 +2114,7 @@
                             <span class="skill-bar-name">数据分析（Python/SQL）</span>
                             <span class="skill-bar-badge badge-master">精通</span>
                         </div>
-                        <div class="skill-bar-track"><div class="skill-bar-fill blue glow" data-width="95"></div></div>
+                        <div class="skill-bar-track"><div class="skill-bar-fill cyan glow" data-width="95"></div></div>
                         <div class="skill-bar-detail">Python、MySQL、Tableau、Power BI、Excel 高级函数 · 可独立完成收益看板数据可视化分析</div>
                     </div>
                     <div class="skill-bar-card">
@@ -2179,7 +2138,7 @@
                             <span class="skill-bar-name">产品设计与原型</span>
                             <span class="skill-bar-badge badge-proficient">熟练</span>
                         </div>
-                        <div class="skill-bar-track"><div class="skill-bar-fill green glow" data-width="85"></div></div>
+                        <div class="skill-bar-track"><div class="skill-bar-fill indigo glow" data-width="85"></div></div>
                         <div class="skill-bar-detail">Figma / Xmind / draw.io · 埋点设计 · PRD / User Story · 用户访谈 · 问卷调研 · 竞品分析</div>
                     </div>
                     <div class="skill-bar-card">
@@ -2239,6 +2198,8 @@
                             <li><div class="explore-dot" style="background:var(--purple);"></div><div><div class="explore-item-title">《用户体验要素》</div><div class="explore-item-desc">战略层、范围层、结构层、框架层、表现层五层模型，系统理解用户体验的分层设计与决策顺序</div></div></li>
                             <li><div class="explore-dot" style="background:var(--orange);"></div><div><div class="explore-item-title">《用户体验设计指南》</div><div class="explore-item-desc">聚焦交互与界面设计的可操作方法，用于评估信息架构、操作路径与反馈设计对体验的影响</div></div></li>
                             <li><div class="explore-dot" style="background:var(--red);"></div><div><div class="explore-item-title">《底层逻辑》</div><div class="explore-item-desc">从事物底层规律出发理解商业与协作中的判断标准，建立可迁移的分析与决策框架</div></div></li>
+                            <li><div class="explore-dot" style="background:var(--indigo);"></div><div><div class="explore-item-title">《精益创业》</div><div class="explore-item-desc">最小可行产品与验证式学习，用低成本实验快速验证假设，减少无效投入</div></div></li>
+                            <li><div class="explore-dot" style="background:var(--green);"></div><div><div class="explore-item-title">《数据驱动》</div><div class="explore-item-desc">从指标设计、实验度量到因果判断，学习用数据支撑产品决策而非只做描述性统计</div></div></li>
                         </ul>
                     </div>
                     <div class="explore-tab-panel" id="panel-methods">
@@ -2251,6 +2212,9 @@
                             <li><div class="explore-dot" style="background:var(--red);"></div><div><div class="explore-item-title">漏斗拆解与 BadCase 归因</div><div class="explore-item-desc">从曝光→点击→支付→续费逐层定位流失，结合 BadCase 结构化归类找到可验证的关键节点</div></div></li>
                             <li><div class="explore-dot" style="background:var(--orange);"></div><div><div class="explore-item-title">A/B 实验与收益口径</div><div class="explore-item-desc">实验期与扩量期分开标注，收益指标与体验/合规指标同时观测，避免只盯单一转化率而误判策略效果</div></div></li>
                             <li><div class="explore-dot" style="background:var(--blue);"></div><div><div class="explore-item-title">生命周期分层运营</div><div class="explore-item-desc">按活跃、付费、流失阶段划分人群，匹配不同触达时机与权益组合，形成「测试-归因-需求-复测」的迭代闭环</div></div></li>
+                            <li><div class="explore-dot" style="background:var(--purple);"></div><div><div class="explore-item-title">RFM 与用户价值分层</div><div class="explore-item-desc">用最近消费、消费频次、消费金额识别高价值与流失风险人群，为差异化权益与触达提供依据</div></div></li>
+                            <li><div class="explore-dot" style="background:var(--green);"></div><div><div class="explore-item-title">假设驱动与最小验证</div><div class="explore-item-desc">把需求写成可证伪的假设，先用最小成本实验验证关键因果，再决定是否放大投入</div></div></li>
+                            <li><div class="explore-dot" style="background:var(--orange);"></div><div><div class="explore-item-title">价格弹性与补贴 ROI</div><div class="explore-item-desc">评估不同人群对价格的敏感度与补贴边际收益，把普惠补贴转为按需求分层出价</div></div></li>
                         </ul>
                     </div>
                     <div class="explore-tab-panel" id="panel-mindset">
@@ -2270,7 +2234,7 @@
                     <div class="projects-grid">
                         <!-- 快影会员商业化策略项目（快手实习，置顶） -->
                         <div class="project-card" data-project="project7">
-                            <div class="project-cover"><img src="ks-renewal.jpg" alt="竞品续费管理入口层级对比" onerror="this.style.display='none'"><div class="project-cover-icon">🔁</div></div>
+                            <div class="project-cover"><img src="ks1-detail.png" alt="个人中心会员入口改造" onerror="this.style.display='none'"><div class="project-cover-icon">🔁</div></div>
                             <div class="project-body">
                                 <div class="project-title">续费管理与路径优化</div>
                                 <div class="project-desc">快影会员 · 转化率 · 平台侧弱化取消链路 + 用户侧改造续费提示、push 触达与积分/红包/体验会员权益刺激，构成「少取消 + 多召回」闭环</div>
@@ -2282,7 +2246,7 @@
                         </div>
 
                         <div class="project-card" data-project="project8">
-                            <div class="project-cover"><img src="ks-bidding.jpg" alt="回购用户转化率与 ARPU 矩阵" onerror="this.style.display='none'"><div class="project-cover-icon">💰</div></div>
+                            <div class="project-cover"><img src="ks2-detail.png" alt="回购转化与ARPU矩阵" onerror="this.style.display='none'"><div class="project-cover-icon">💰</div></div>
                             <div class="project-body">
                                 <div class="project-title">用户分层出价优化</div>
                                 <div class="project-desc">快影会员 · ARPU · 首月与次月价差过大、无差别补贴培养价格敏感；从生命周期与场景切入，高溢价用户收回补贴、低需求用户保留优惠与分段扣费</div>
@@ -2294,7 +2258,7 @@
                         </div>
 
                         <div class="project-card" data-project="project9">
-                            <div class="project-cover"><img src="ks-growth.jpg" alt="会员成长金字塔模型" onerror="this.style.display='none'"><div class="project-cover-icon">🌱</div></div>
+                            <div class="project-cover"><img src="ks3-detail.png" alt="支付成功页价值表达" onerror="this.style.display='none'"><div class="project-cover-icon">🌱</div></div>
                             <div class="project-body">
                                 <div class="project-title">会员价值透传与成长体系</div>
                                 <div class="project-desc">快影会员 · 付费次数 · 按生命周期与创作旅程梳理价值优化点，MVP 透传会员功能价值 + 打卡即时奖励，沉淀长期成长值体系</div>
@@ -2306,7 +2270,7 @@
                         </div>
 
                         <div class="project-card" data-project="project10">
-                            <div class="project-cover"><img src="ks-payment.jpg" alt="支付成功页价值表达改造" onerror="this.style.display='none'"><div class="project-cover-icon">📲</div></div>
+                            <div class="project-cover"><img src="ks4-detail.png" alt="挽留弹窗链路优化" onerror="this.style.display='none'"><div class="project-cover-icon">📲</div></div>
                             <div class="project-body">
                                 <div class="project-title">会员触达与支付链路优化</div>
                                 <div class="project-desc">快影会员 · 付费次数 · 围绕支付全旅程：购前价格优惠建立动机、购中待支付提醒减少流失、购后价值透传与 push 强化权益到账</div>
@@ -2430,66 +2394,6 @@
                                 <div class="project-hover">
                                     <div class="project-hover-line">800 万+ 气象数据 → LSTM 预测，产出 2 篇 SCI</div>
                                     <div class="project-hover-metrics">1 项软件著作权 · 预测准确率 ↑12% · 参与国重课题</div>
-                                </div>
-                        </div>
-
-                        <!-- 项目2 -->
-                        <div class="project-card" data-project="project2">
-                            <div class="project-cover">
-                                <img src="cover-quality.svg" alt="生产质量数据分析 SPC 监控" onerror="this.style.display='none'">
-                                <div class="project-cover-icon">📊</div>
-                            </div>
-                            <div class="project-body">
-                                <div class="project-title">生产质量数据分析系统</div>
-                                <div class="project-desc">山东鲁欣实习期间建立质量监控日报系统，追踪 FPY、缺陷分布等关键指标，发现湿度与缺陷率强相关（R&gt;0.7），缺陷率降低 8%</div>
-                                <div class="project-metrics">
-                                    <span>缺陷率 ↓8%</span>
-                                    <span>报表 2h→15min</span>
-                                    <span>3 项建议落地</span>
-                                </div>
-                                <div class="project-tags">
-                                    <span class="project-tag">Python</span>
-                                    <span class="project-tag">统计分析</span>
-                                    <span class="project-tag">质量监控</span>
-                                    <span class="project-tag">相关性分析</span>
-                                </div>
-                                <div class="project-links">
-                                    <a class="project-link">查看详情 →</a>
-                                </div>
-                            </div>
-                                <div class="project-hover">
-                                    <div class="project-hover-line">质量日报自动化，定位湿度-缺陷强相关（R&gt;0.7）</div>
-                                    <div class="project-hover-metrics">缺陷率 ↓8% · 报表 2h→15min · 提出 3 项改进</div>
-                                </div>
-                        </div>
-
-                        <!-- 项目4 -->
-                        <div class="project-card" data-project="project4">
-                            <div class="project-cover">
-                                <img src="cover-construction.svg" alt="工程项目管理数字化 CPM 关键路径" onerror="this.style.display='none'">
-                                <div class="project-cover-icon">🏗</div>
-                            </div>
-                            <div class="project-body">
-                                <div class="project-title">工程项目管理数字化</div>
-                                <div class="project-desc">中建三局实习期间协助 3.2 亿合同额项目进度与成本管理，用 SQL+Tableau/Power BI 识别偏差，周报效率提升 60%</div>
-                                <div class="project-metrics">
-                                    <span>合同额 3.2 亿</span>
-                                    <span>成本 ≤98%</span>
-                                    <span>周报 ↑60%</span>
-                                </div>
-                                <div class="project-tags">
-                                    <span class="project-tag">Tableau</span>
-                                    <span class="project-tag">Power BI</span>
-                                    <span class="project-tag">项目管理</span>
-                                    <span class="project-tag">数据可视化</span>
-                                </div>
-                                <div class="project-links">
-                                    <a class="project-link">查看详情 →</a>
-                                </div>
-                            </div>
-                                <div class="project-hover">
-                                    <div class="project-hover-line">3.2 亿合同额项目成本/进度管理数字化</div>
-                                    <div class="project-hover-metrics">周报效率 ↑60% · SQL + Tableau/Power BI 分析</div>
                                 </div>
                         </div>
 
@@ -2909,7 +2813,7 @@ function initRadarChart() {
             symbol: 'circle',
             symbolSize: small ? 5 : 7,
             data: [{
-                value: [95, 92, 85, 82, 80, 88],
+                value: [95, 92, 85, 82, 93, 88],
                 name: '能力评分',
                 areaStyle: { color: 'rgba(59,130,246,0.15)' },
                 lineStyle: { color: '#3B82F6', width: small ? 1.5 : 2 },
@@ -2985,7 +2889,8 @@ var PROJECT_DATA = {
             { label: '回购月卡续费率', value: '+11%' }
         ],
         outcome: '通过续费管理入口下沉、VIP 页文案弱化、端内外 push 与会员价值强化，形成「平台侧少取消 + 用户侧强召回」的双路径闭环。一期验证会员收入 +1.237%、自动续费收入 +2.00%、续费率 +2.946%；扩量后会员收入 +3.6%（+1.3w/日）、续费率 +3.3pp，微信二次投诉率稳定在 0.1% 以内。',
-        chart: 'ks-renewal.jpg', chartCaption: '图｜竞品「续费管理」入口层级对比——快影是唯一在「我的」页单列入口的产品（来源：项目文档·项目一 / 项目二）',
+        chart: 'ks1-detail.png', chartCaption: '图｜个人中心会员入口改造：权益数量 + 身份特权 + 行动按钮',
+        sections: [{"title": "keynote", "lines": ["针对临期用户取消续费率高的问题，平台侧弱化取消链路、增加取消续费成本；用户侧改造续费提示、新增 push 触达并叠加积分/红包/体验会员等权益刺激，把「即将流失」转成「续费决策」。两侧共同构成「少取消 + 多召回」的续费转化闭环。"]}, {"title": "背景与核心问题", "lines": ["取消入口过浅。 快影 VIP 前 3 日取消续费比例较高，「我的」页一级即可看到续费管理入口；竞品入口普遍更深，快影是其中唯一在「我的」页单列续费管理入口的产品。", "续费率持续承压。Q2 起首购续费率下滑，首购 60 日续费率为 23.67%、30 日续费率为 14.68%；首月过度补贴与「取消再买套优惠」进一步放大价敏。", "临期用户大量不在端内。 每天 21 万+ 用户 10 天后到期，仅约 21% 每天活跃、70% 不进端内；原有端内提示以纯文字为主，端外没有系统触达。", "不能无差别打扰。 必须区分会自然扣费的签约用户与到期后无待扣订单的用户，避免对可自然续费用户重复营销。", "图 1｜竞品续费管理入口层级对比：快影入口最浅", "图 2｜临期用户规模与活跃结构：21w+ 临期、70% 不进端内"]}, {"title": "目标与策略", "lines": ["目标 ｜ 策略 ｜ 核心观测指标", "降低主动取消 ｜ 下沉取消入口、弱化提示、增加挽留，但保留合规退出路径 ｜ 会员续费率、自动续费收入、签约设备数、微信二次投诉率", "提升临期召回 ｜ 端内多入口承接 + 端外 push + 组合权益 ｜ 临期续费率、回购月卡续费率、会员收入", "控制风险 ｜ 精准识别人群、分端分策略、频控与投诉阈值 ｜ 客诉、签约状态误判、端内打扰"]}, {"title": "需求详情", "lines": ["1. 平台侧：分阶段弱化取消链路。", "阶段 ｜ 主要动作 ｜ 需求详情 ｜ 设计要点", "一期 ｜ VIP页「已开启自动续费」标签隐藏「我的」页「续费管理」入口迁移至「设置」页帮助中心「管理自动续费」入口隐藏客服/智能客服自动续费栏目降权； ｜ 先验证「入口弱化 → 续费率提升」，保留可取消的合规路径", "二期 ｜ 设置页入口进一步下沉；VIP 页自动续费文案弱化；取消自动续费叠加挽留弹窗；补齐 iOS 端策略 ｜ 扩大策略覆盖，并同步观察投诉率，避免把「降取消」做成「阻碍取消」", "2. 用户侧：临期 10 天的端内外承接。", "人群口径：还有 10 天到期，且到期日后无即将生效订单；以「无待扣订单 + 无手动续费订单」判断，VIP/SVIP 均覆盖。", "端内触点：", "续费横条由 T-7 改为可配 T-X；", "个人中心会员入口常驻；", "订阅页弹窗按 10 天 3 次、每人每日 1 次频控出现。", "端外触点：", "T-3、T-1 下发 push，按 VIP/SVIP 分别落地；", "权益刺激：", "积分、2 元红包、SVIP 体验卡组合使用；", "奖品先到账为待启用，次月会员生效后才可用，配合站内信到账/生效通知。", "3. 文案随剩余时间切换，先讲损失、再给钩子。", "用户状态 ｜ T-3 前：强化权益损失 ｜ T-3 内：强化续费收益", "无折扣 ｜ 「N 天后 220w+ 会员模板将离你而去」等 ｜ 「留住特权」「解锁权益」等行动文案", "有折扣 ｜ 保留权益损失表达，提示账户可用优惠 ｜ 续订额外送 300/500 积分、立省 X 元、赠 3 天 SVIP", "需求详情：", "个人中心", "续费提醒与push", "图 3｜个人中心会员入口改造：权益数量 + 身份特权 + 行动按钮"]}, {"title": "结果与收益", "lines": ["策略 ｜ 结果 ｜ 口径", "续费链路一期 ｜ 续费指标：会员续费率+8.1%（+3.4pp），首购月卡续费率+26%（3.8pp)，连续月卡续费率+6.2%(+4.1pp)；下钻到会员身份：自动续费会员设备数+1.6%（+9812/d），自动续费会员净收入+3.8%(正向波动呈显著趋势)； ｜ 实验期", "续费入口下沉二期 ｜ 大盘指标：核心指标：会员收入规模+3.6%（+1.3w/d），财务口径付费收入+3.3%（+1.3w/d）续费指标：会员续费率+3.3%（+1.3pp），回购月卡续费率+13%（2.4pp)下钻到会员身份：核心干预人群自动续费会员收入+2.9%（+7.8k/d）(正向波动呈显著趋势)，验证策略有效性； ｜ 12%→50% 扩量", "临期用户路径 ｜ 「大盘指标」：会员收入规模+2.4%（+9.4k/d），会员收入规模（含金币）+2.4%（+9.8k/d），财务口径总付费收入+2.6%（+1w/d），回购月卡续费率+11%，SVIP会员收入规模+13%（5.2k/d）「会员身份拆解」：策略核心涨在策略人群会员期间用户上，会员期间非自动代扣用户收入规模+32%（+4.5k/d） ｜ 10.5%→50% 扩量", "项目沉淀的不只是若干入口调整，而是一条可复用路径：先用平台侧减少主动流失，再在临期窗口用权益和触达完成召回；价格、入口、触达各自实验，收益分开看口径。"]}],
         star: {
             situation: '快影 VIP 前 3 日取消续费比例较高，直接损伤后续续费收入；「我的」页一级即可见续费管理入口，取消成本明显低于竞品。每天 21 万+ 用户 10 天后到期，其中仅约 21% 每天活跃、70% 不进端内，端外完全没有触达；端内临期提示过小，唤回作用有限。',
             task: '作为商业化策略产品实习生负责续费率与会员增收，在不触碰微信投诉合规红线（二次投诉率 < 0.1%）的前提下，通过弱化取消链路与临期召回双路径提升续费率、回购月卡续费率与会员收入。',
@@ -3012,7 +2917,8 @@ var PROJECT_DATA = {
             { label: '观测口径', value: '收益 + 续费 + 首购规模' }
         ],
         outcome: '回购侧圈定会员流失 0–10 天、VIP 连续包月用户做阶梯抬价，二期扩至 11–20 天高意向用户，各入口出价保持一致；首购侧把已验证策略复用到注册生命周期。补贴从普惠工具变成分层经营工具：高意愿回收补贴、低需求保留缓冲，约 20%+ 回购人群撬动收益增长。',
-        chart: 'ks-bidding.jpg', chartCaption: '图｜回购用户转化率与 ARPU 矩阵——流失 0–10 天是优先抬价人群（来源：项目文档·项目二）',
+        chart: 'ks2-detail.png', chartCaption: '图｜回购用户转化率与 ARPU 矩阵：流失 0–10 天是优先抬价人群',
+        sections: [{"title": "keynote", "lines": ["首购用户出价偏低、新回用户续费率偏低，根因是首月与次月价差过大、无差别补贴培养了价格敏感。项目从生命周期和使用场景切入：对高意愿、高溢价用户收回无效补贴，对低需求用户保留必要优惠并用更平稳的分段扣费缩小价差，从「无差别补贴」转向「按需求分层出价」。"]}, {"title": "背景与核心问题", "lines": ["首月补贴并不等于长期留存。H1 新回续费率波动下降，首购用户波动更明显；首月与次月价差过大，用户续费时更关注价格而非价值。", "同一价格对不同人群的含义不同。 回购侧，流失越久转化率整体越低，但流失 0–10 天用户同时具备高 ARPU 与高回购转化，存在溢价空间；首购侧，注册 0–10 天是高意愿转化期，注册 11–60 天客单价波动对首购转化影响相对有限。", "高需求与低需求不能用同一套抬价。 高频、多场景、深度使用者产品依赖更强；低频用户直接抬价可能伤害新回规模，需要保留优惠或采用分段扣费。", "图 1｜回购用户转化率与 ARPU 矩阵：流失 0–10 天是优先抬价人群", "图 2｜首购用户：注册天数与转化率、ARPU 的关系", "图 3｜不同注册天数下价格带与续费率趋势：更高 ARPU 对应更高续费率"]}, {"title": "目标与策略", "lines": ["人群 ｜ 识别维度 ｜ 价格策略 ｜ 业务目标", "回购高意向 ｜ 会员失效天数、ARPU、回购转化率 ｜ 收回无效补贴，阶梯抬价 ｜ 提升回购 ARPU 与回购收入", "首购高意向 ｜ 注册天数、首购转化率、ARPU、价格带续费率 ｜ 复用回购逻辑，按注册天数阶梯抬价 ｜ 提升首购收入，缩小首月/次月价差", "高频深度用户 ｜ 使用频次、跨场景深度、续费相关性 ｜ 验证溢价空间 ｜ 释放高需求用户支付潜力", "低频低需求用户 ｜ 使用频次与需求强度 ｜ 保留必要优惠；首月不变、次月小幅降价、第三月回标准价 ｜ 平稳价差，避免新回规模受损"]}, {"title": "需求详情", "lines": ["1. 回购侧：先找到「真需求 × 高转化 × 低价敏」人群。", "首期圈定会员流失 0–10 天、VIP 连续包月用户，在 reco 出价基础上  +0.5/+1/+2元，最高购买价不超过 18 元。", "二期扩展至会员流失 11–20 天高意向用户，在 reco 出价基础上  +0.5/+1/+2元，最高购买价不超过 18 元。", "各入口（模板、高编素材、小工具功能）出价保持一致，避免同一用户在不同场景看到不同价格。", "2. 首购侧：把已验证的回购策略复用到注册生命周期。", "方案层级 ｜ 人群分组 ｜ 价格与范围", "需求分组 ｜ 注册 0–10 天、11–30 天、31–60 天首购但流失用户 ｜ VIP 连续包月；iOS、安卓、鸿蒙", "实验细分 ｜ 0–10 天外，进一步按 11–20、21–30、31–40、41–50、51–60 天拆分 ｜ 每组分别测试 +0.5、+1、+2 元", "统一约束 ｜ 各入口出价一致 ｜ 最高购买价不超过 18 元", "配置能力 ｜ 首购按注册天数、回购按流失天数；金额支持抬价与降价 ｜ 便于快速扩量和回收策略", "3. 实验与观测：收益和续费同时看。", "观测指标：续费率、续费收入、首购会员规模与首购会员收入。抬价不能只看当笔 ARPU，还要看首购规模是否受损，以及首月/次月价差缩小后续费是否改善。"]}, {"title": "结果与收益", "lines": ["阶段 ｜ 结果/预期 ｜ 状态与口径", "回购流失0-10天首次抬价1元5%-30% ｜ 「大盘指标」：新回会员收入规模+6.9%（+8.3k/d）「会员身份拆解」：策略核心涨在回购用户上，回购用户收入规模+9.5%（+6.9k/d），回购arpu+4%（波动正向呈现显著趋势），近一日快影VIP成功付费订单金额+9.5%(+6,990/d)。 ｜ 已验证，5%→30% 扩量记录", "回购流失0-10天 抬价1元30%→60% ｜ 「大盘指标」：会员收入规模+1.9%（+7.5k/d），新回会员收入规模+3.3%（+5.5k/d）「会员身份拆解」：策略核心涨在回购用户上，回购用户收入规模+3.5%（+3.5k/d），回购arpu+3.8% ｜ 已验证，扩量期", "回购 流失0-10天抬价1元60%→95% ｜ 「大盘指标」：新回会员收入规模+3.1%（+4.2k/d）「会员身份拆解」：增量由抬价策略下回购用户 ARPU 提升贡献，回购用户收入规模+3.9%（+3.9k/d），回购arpu+3.6%，验证策略有效性 ｜ 已验证，扩量期", "回购二期 11-20天抬价2元 10%→30% ｜ 「大盘核心指标」：无显著波动「会员身份拆解」：增量来自回购用户，符合实验预期。回购用户下：会员收入规模+7.4%（+5.4k/d），近1日快影VIP成功付费订单金额+7.4%(+5,473/d)，回购用户arpu+4.4%（+0.6元/人） ｜ 已验证，失效 11–20 天人群", "首购抬价 0.5元/1元0-5天6-10天11-20天 ｜ 原文预估收入约 +2%，策略人群续费率 +0.5～1pp【在线文档：价格实验阶段性看清】 ｜ 方案预期，非已上线结果", "述职将这一阶段概括为：约 20%+ 回购人群撬动收益增长。真正的策略升级不是「涨价」，而是把补贴从普惠工具变成分层经营工具：高意愿用户回收补贴，低需求用户保留缓冲。"]}],
         star: {
             situation: '首购用户出价偏低、新回用户续费率偏低，首月与次月价差过大、无差别补贴培养了价格敏感。同一价格对不同人群含义不同：流失 0–10 天用户同时具备高 ARPU 与高回购转化，存在溢价空间；注册 0–10 天是高意愿转化期；高频、多场景、深度使用者产品依赖更强，低频用户直接抬价可能伤害新回规模。',
             task: '负责快影会员 ARPU 提升，把补贴从「普惠工具」变成分层经营工具，在控制成本的同时实现大盘与策略人群的正向收益。',
@@ -3039,7 +2945,8 @@ var PROJECT_DATA = {
             { label: '权益使用>30次', value: '续费率 58%–79%' }
         ],
         outcome: '建立递进链：权益可见 → 权益被用 → 创作结果被看见 → 使用行为被长期激励。MVP 先在高流量场景（支付成功页等）透传会员功能价值，并以「会员创作足迹」一页纸验证结果价值；再把有效的活跃与权益使用行为迭代为 V0–V4 成长值体系（成长值 = 活跃天数×3 + 导出次数×15 + 续费次数×200），配合等级、差异化权益、月度福利与升降级机制持续激励。',
-        chart: 'ks-growth.jpg', chartCaption: '图｜会员成长金字塔模型——等级体系升级 / 积分权益 / 里程碑权益（来源：项目文档·项目三）',
+        chart: 'ks3-detail.png', chartCaption: '图｜支付成功页价值表达：把「支付成功」变成「权益到账」',
+        sections: [{"title": "keynote", "lines": ["基于用户生命周期和创作旅程，按用户分层梳理创作前、中、后的会员价值优化点：MVP 先在高流量场景透传「会员功能价值」，再通过付费权益创作打卡与即时奖励，让用户感知「会员帮我完成了什么」；最后把有效的活跃和权益使用行为沉淀为长期成长值体系，用等级、差异化权益、月度福利和升降级机制持续激励。"]}, {"title": "背景与核心问题", "lines": ["会员供给增加，但价值感知没有同步增加。过往会员场景聚焦转化，转成会员后缺少「会员有什么、会员帮你完成了什么」的表达，用户续费仍主要依赖价格判断。", "权益使用深度与续费强相关。 付费权益使用超 30 次的用户续费率为 58%–79%，未使用付费权益者仅 9.3%；付费模板对续费率差值仅 +0.1pp，而 AI 功能 +4.7pp、VIP 素材 +4.2pp。", "价值透传需要时机。 购前、会员体验中、流失后用户的决策动机不同；创作节点和会员生命周期传达不同价值框架", "购前：主打核心供给价值，搭配优惠降低决策门槛，建立权益预期，激发购买需求", "会员状态下：突出专属身份感与创作正反馈价值，强化会员尊享感知，传递功能对创作提效提质", "流失后：主打损失厌恶价值，提醒会员权益失效，结合回归优惠唤醒续费意愿", "长期问题不是再做一个提醒，而是让低活用户向高留存用户跃迁。 成长体系现状中 V0 用户占 70.7%，高等级用户占比很低，说明大量用户尚未形成稳定的权益使用习惯。"]}, {"title": "目标与策略", "lines": ["阶段 ｜ 用户要感知什么 ｜ 产品动作 ｜ 目标", "MVP：功能价值 ｜ 会员有什么 ｜ 支付成功页、创作高流量场景透传权益 ｜ 用非价格抓手提升签约留存", "深化：结果价值 ｜ 用会员做出了什么 ｜ 创作足迹、播放/点赞/涨粉等正反馈 ｜ 把权益使用与创作成果连接", "加深：理解价值 ｜ 产品懂我的创作动机 ｜ 风格标签、创作解读、个性化表达 ｜ 从功能认可走向身份与情绪认同", "长期：成长体系 ｜ 持续使用会获得更多 ｜ 打卡 + 即时奖励 → 成长值、等级、月度福利、升降级 ｜ 让高频权益使用成为长期留存机制"]}, {"title": "需求详情", "lines": ["1. 先选对触点和透传内容。", "支付成功页覆盖 100% 付费用户，且发生在付费决策刚完成的时点，是功能价值透传的第一触点；支付中新增待支付半屏页透传会员价值；后续再沿支付到创作的动线扩展到高频创作场景。生命周期上，购前强调供给与优惠，会员中强调身份和创作正反馈，流失后强调损失厌恶与回归优惠。", "模块 ｜ 详情", "支付成功页价值表达把「支付成功」变成「权益到账」 ｜ 现状：各场景无差异化表达     本期优化：把「支付成功」变成价值体验瞬间，取消双按钮", "待支付半屏页新增价值表达 ｜ 现状：生硬收银台             本期优化，新增半屏支付页透传价值表达：", "2. MVP阶段用「会员创作足迹」验证结果价值。", "通过「会员权益一页纸」的形式，强化用户对于快影会员产品的价值感知，验证对于会员用户对于价值表达是否感兴趣，模板用户为大头，MVP验证阶段核心聚焦模板用户", "面向近 30 天有模板使用的会员，一页展示模板使用称号（狂热者/达人/探索者/新手）、风格标签、风格解读和月度播放高光，并提供点赞分享与个人中心红点入口。它解决的是「会员期间我完成了什么」，而不是再次罗列会员商品权益。", "3. 把有效行为固化为成长体系。", "核心思路", "围绕会员生命周期，识别续费高度相关的活跃来访，付费权益使用深度等关键行为，通过任务体系和激励机制牵引用户完成行为几类；除可视化权益展示外，推动用户从“了解权益”转向“持续使用权益”，强化会员价值感知与续费意愿", "续费率与价格强相关，其次为会员活跃天数以及付费权益使用深度，出价部分已在优化；权益是会员的核心，同步也需将此过程指标最为优化重点加强用户对付费权益认知，认可价值从而留存；", "行为牵引上对回购和存量用户关联更显著，判断对存量用户撬动更大；", "数据 ｜ 活跃&权益使用深度与续费相关性", "价格和续费率最强相关（已在推进），行为活跃天数与付费权益使用深度", "方案设计", "MVP阶段：以付费权益创作打卡+即时奖励形式进行MVP，先聚焦“活跃”和“使用付费权益”两个相关性高行为验证对不同生命周期用户的续费提升；一方面低成本验证行为提升与续费/会员留存的因果关系；另一方面沉淀任务参与、权益使用和激励成本梳理，为后续成长值规则、等级门槛与权益配置提供依据。", "终极方案：将MVP验证有效的活跃与权益使用行为迭代为长期成长值体系，并通过等级、差异化权益、月度福利和升降级机制，持续激励用户使用", "MVP方案demo（以下为云音乐案例） ｜ 理想终态方案", "【在线文档：【商业化】会员价值总结（模板用户）】 （见文档二期） ｜ 理想终态：【在线文档：会员成长体系方案】"]}, {"title": "结果与收益", "lines": ["价值透传已拿到非价格抓手收益。支付成功页功能价值透传后，次日签约留存率 +3.3%、3 日签约留存率 +3.2%、7 日签约留存率 +3.5%。", "创作足迹是结果价值的 MVP。 当前材料体现为方案与 demo，实验上线。", "成长体系是能力储备与长期机制。先用任务机制引导权益使用、叠加激励，撬动高占比低频用户向上跃迁，验证后再沉淀为成长体系。", "项目的核心不是「多做几页会员权益介绍」，而是建立一条递进链：权益可见 → 权益被用 → 创作结果被看见 → 使用行为被长期激励。"]}],
         star: {
             situation: '会员供给增加但价值感知未同步提升，用户续费仍依赖价格判断；付费权益使用超 30 次的用户续费率为 58%–79%，未使用者仅 9.3%，而付费模板对续费率差值仅 +0.1pp、AI 功能 +4.7pp、VIP 素材 +4.2pp。购前 / 会员中 / 流失后用户决策动机不同，成长体系现状中 V0 用户占 70.7%，大量用户尚未形成稳定权益使用习惯。',
             task: '负责会员付费次数与价值感知，用非价格抓手提升签约留存与续费意愿，并把有效的活跃与权益使用行为沉淀为长期成长机制。',
@@ -3066,7 +2973,8 @@ var PROJECT_DATA = {
             { label: '待支付提醒', value: '10 → 20 分钟' }
         ],
         outcome: '形成完整支付链路：购前建立价值动机 → 下单未付及时召回 → 待支付页重申价值与优惠 → 收银台完成支付 → 支付成功页确认权益。待支付提醒覆盖 VIP / SVIP / 积分订单与全渠道，新增半屏待支付页按订单来源透传价值；同步优化半屏 / 全屏承接、关闭体验与购后 push 强化权益到账。',
-        chart: 'ks-payment.jpg', chartCaption: '图｜支付成功页价值表达改造——把「支付成功」变成价值体验瞬间（来源：项目文档·项目四）',
+        chart: 'ks4-detail.png', chartCaption: '图｜优化挽留弹窗链路：无付费意愿用户可顺利关闭',
+        sections: [{"title": "keynote", "lines": ["会员转化链路过去偏重「让用户立即买」，缺少活跃、创作和支付后的正向行为引导。项目围绕支付全旅程做工：「购前」价格优惠建立动机，「购中」用待支付订单提醒减少流失，优化半屏/全屏承接与收银台体验，「购后」用页面价值透传和 push强化权益到账，最终同时提升支付转化与付费次数。"]}, {"title": "背景与核心问题", "lines": ["链路缺少正向引导。 会员转化只关注支付本身，缺少活跃、创作、权益到账等后续行为引导；支付成功页仍是双按钮，各场景没有差异化价值表达。", "大量订单停在未支付。 待支付 PRD 摸底：支付失败占比 47%，其中用户未支付/取消占 85%+。已有挽留弹窗之外，仍缺少覆盖用户路径的待支付提醒。", "半屏只讲价格，全屏决策较重。 半屏转化率高，但聚焦商品与价格，用户感知的是付费门槛；全屏价值信息更完整，但链路更长。", "关闭体验反向劝退。 VIP 半屏关闭热区小，关闭挽留弹窗后还会回到 VIP 半屏，形成循环。", "图 1｜支付成功率空间摸底：支付失败占 47%，未支付/取消占失败原因 85%+"]}, {"title": "目标与策略", "lines": ["支付阶段 ｜ 核心问题 ｜ 策略 ｜ 目标指标", "购前/下单前 ｜ 价值动机不足 ｜ 分场景权益透传、push 引导 ｜ 支付转化、会员 DAU、导出", "下单未支付 ｜ 订单在有效期内流失 ｜ 20 分钟待支付提醒、多入口召回、优惠与倒计时 ｜ 待支付订单支付成功率、会员收入", "支付承接 ｜ 半屏信息少、全屏链路长 ｜ 半屏权益展示、过渡页、全屏与挽留方案实验 ｜ 页面支付转化、留存", "支付后 ｜ 用户未感知权益到账 ｜ 支付成功页单按钮 + 分场景价值表达 ｜ 签约留存、次月续费"]}, {"title": "需求详情", "lines": ["0. 页面价值透传与 push：按购前、购中、购后分别设计。", "场景 ｜ 触发与内容 ｜ 体验约束", "订阅页购前 ｜ 回退时用红包/专属权益引导开启 push，24 小时倒计时 ｜ 非会员、无红包且未开 push；避免重复打扰", "支付成功 ｜ 双按钮改单按钮「确认并开启」；按模板/素材/功能展示不同权益文案 ｜ 覆盖全屏与半屏、VIP/SVIP、深浅色", "会员购后 ｜ 非签约用红包节点，签约会员用服务通知、不下发红包 ｜ 不打断已签约状态", "权益上新弹窗 ｜ 关闭后引导开启通知，展示剪同款推荐付费模板 ｜ 一天 ≤2 次、7 天 ≤3 次", "「购前」：详见会员营销活动", "概述：以周度「会员日」与节日长周期卡为抓手，用周期性权益差和节日心智拉动会员收入与结构优化（季卡/年卡占比）", "618活动 ｜ 周末会员日 ｜ 双节活动 ｜ 双11活动", "2.「购中」： 待支付订单提醒：", "订单范围覆盖 VIP、SVIP 与积分订单，覆盖所有支付渠道；待支付提醒时长由 10 分钟延长至 20 分钟，有效期内可见，过期后不再展示。", "新增半屏待支付页，页面分三层：", "第一层按订单来源透传价值（如「选中的模板和 223w+ 专属模板等你解锁」「633w+ 专属素材」「高阶创作功能」「XX 积分待到账」）；", "第二层展示原价、优惠和剩余时间；", "第三层保留支付方式并衔接收银台。安卓走「入口—待支付页+收银台—支付」，iOS 通过参数控制是否跳转待支付页。", "入口 ｜ 展示与跳转 ｜ 关键规则", "一级页面横条 ｜ 「去支付」→ 待支付半屏页 → 收银台 ｜ 本次频控 n=1；会员订单优先于积分订单", "一级页面挂件 ｜ 展开/收起展示折扣或加赠及倒计时 → 待支付页 ｜ 与横条互斥；关闭横条后可出现挂件", "个人中心会员卡片 ｜ 卡片展示订单权益、倒计时与「去支付」 ｜ 有效期内始终可见；点击拉起半屏支付页", "剪辑页/营销 tab 订阅入口 ｜ 图标文案提示折扣或待解锁 → 订阅页待支付横条 → 收银台 ｜ VIP/SVIP 展示页面按订单类型区分", "个人中心积分入口 ｜ 红点提示「优惠」或「待到账」→ 积分订阅页 → 收银台 ｜ 仅积分订单", "具体实现：", "图 2｜待支付横条样式：订单权益 + 倒计时 + 去支付 ｜ 图 3｜订阅页待支付横条样式：订单权益 + 倒计时 + 去支付 ｜ 图 4｜新增待支付页 after：价值表达、订单优惠、剩余时间与支付方式", "现状：各场景无差异化表达本期优化：把「支付成功」变成价值体验瞬间，取消双按钮"]}, {"title": "结果与收益", "lines": ["push 一期已有过程收益。会员 DAU +0.58%（+2132/天）、快影导出设备 +0.88%（+2058/天）、模板导出作品 +0.33%。", "会员用户：DAU+0.58%(推全+2132/天），快影导出设备数+0.88%（推全+2058/天）", "生产指标：导出设备数+0.15%（推全+4241个/天）模版导出作品数+0.33%（推全+11,062/天），快影编辑导出作品设备数+0.30%（推全+14,381/天）", "待支付订单提醒的目标。提高符合条件的待支付订单在有效期内的支付成功率并提升收入。PRD 已给出实验参数与实验地址，但未给出上线收益数字，因此这里不写收入增量。", "项目最终形成一条完整支付链路：购前建立价值动机 → 下单未付及时召回 → 待支付页重申价值与优惠 → 收银台完成支付 → 支付成功页确认权益。"]}],
         star: {
             situation: '会员转化链路只关注支付本身，缺少活跃、创作、权益到账等后续行为引导；支付成功页仍是双按钮、各场景无差异化表达。待支付摸底显示支付失败占比 47%，其中用户未支付 / 取消占 85%+，缺少覆盖用户路径的待支付提醒。半屏转化率高但聚焦商品价格，全屏价值信息更完整却链路更长；VIP 半屏关闭热区小、关闭挽留后又回到半屏形成循环。',
             task: '负责会员触达与支付链路优化，在收入不掉或微负的前提下提升支付转化与付费次数，并修复劝退型体验问题。',
@@ -3118,26 +3026,6 @@ var PROJECT_DATA = {
         ],
         outcome: '建立的 LSTM 降雨预测模型将短期降雨预测准确率提升了 12%，相关成果已发表于 2 篇 SCI 期刊论文，并申请 1 项软件著作权。'
     },
-    project2: {
-        icon: '📊', gradient: 'linear-gradient(135deg, #10B981, #059669)',
-        title: '生产质量数据分析系统',
-        subtitle: '山东鲁欣冶金科技 · 实习项目 · 2025.02 — 2025.05',
-        meta: [
-            { label: '项目类型', value: '质量监控系统' },
-            { label: '我的角色', value: '数据分析实习生' },
-            { label: '影响产线', value: '2 条主要产线' },
-            { label: '项目周期', value: '3 个月' }
-        ],
-        tech: ['Python', 'Excel VBA', '统计分析', '相关性分析', '数据可视化'],
-        background: '在山东鲁欣实习期间，发现生产质量数据未被系统化追踪的问题。主动建立每日质量数据报表系统，对 FPY（一次通过率）、缺陷分布等关键指标进行监控和分析。',
-        results: [
-            { label: '缺陷率降低', value: '降低 8%' },
-            { label: '关键因子', value: '发现湿度相关性 R>0.7' },
-            { label: '改进建议', value: '提出 3 项' },
-            { label: '报表效率', value: '从 2h 缩短至 15min' }
-        ],
-        outcome: '通过建立系统化的质量监控体系，帮助产线将缺陷率降低了 8%。发现环境湿度与产品缺陷率存在显著相关性（R>0.7），提出的 3 项改进建议均被采纳实施。'
-    },
     project3: {
         icon: '🚦', gradient: 'linear-gradient(135deg, #3B82F6, #1D4ED8)',
         title: '交通行业 RAG 智能问答系统',
@@ -3157,26 +3045,6 @@ var PROJECT_DATA = {
             { label: '幻觉率', value: '15% → 4%' }
         ],
         outcome: '0–1 搭建 RAG 业务侧评测体系，覆盖 1000+ 真实问答用例；一轮评测定位切片策略、检索规则等 12 项核心缺陷，推动算法侧修复后回答可用率由 68% 提升至 89%、幻觉率由 15% 降至 4%，并形成「测试→归因→需求→复测」的持续迭代机制。'
-    },
-    project4: {
-        icon: '🏗', gradient: 'linear-gradient(135deg, #3B82F6, #1D4ED8)',
-        title: '工程项目管理数字化',
-        subtitle: '中建三局第二工程有限公司 · 实习项目 · 2024.07 — 2024.09',
-        meta: [
-            { label: '项目类型', value: '工程项目管理' },
-            { label: '我的角色', value: '数据分析 / PM 助理' },
-            { label: '项目规模', value: '合同额 3.2 亿' },
-            { label: '项目周期', value: '4 个月' }
-        ],
-        tech: ['SQL', 'Tableau', 'Power BI', 'Xmind', '斑马进度计划', 'CPM'],
-        background: '在中建三局实习期间，协助项目经理进行多方沟通协调，使用数据可视化工具提升项目管理效率。运用 CPM 关键路径法编制项目计划，通过数据分析识别进度偏差。',
-        results: [
-            { label: '进度偏差', value: '识别 2 项' },
-            { label: '成本控制', value: '预算 98% 以内' },
-            { label: '设计变更冲突', value: '解决 2 次' },
-            { label: '周报效率', value: '提升 60%' }
-        ],
-        outcome: '通过引入数据可视化和关键路径管理法，帮助项目团队将周报制作效率提升 60%，及时识别并纠正 2 项进度偏差，项目总成本控制在预算的 98% 以内。'
     },
     project5: {
         icon: '🕸️', gradient: 'linear-gradient(135deg, #8B5CF6, #EC4899)',
@@ -3253,6 +3121,24 @@ function openDrawer(projectId) {
             '</div>';
     }
 
+    // 原文档五框架结构（keynote—背景与核心问题—目标与策略—需求详情—结果与收益）
+    var sectionsHTML = '';
+    if (data.sections) {
+        sectionsHTML = '<div class="drawer-section"><div class="drawer-section-title">📑 原文档项目详解</div>' +
+            data.sections.map(function(sec) {
+                var lines = sec.lines.map(function(line) {
+                    return '<p style="font-size:13px;line-height:1.8;color:var(--text-2);margin:0 0 7px;">' + line + '</p>';
+                }).join('');
+                var img = (sec.title === '需求详情' && data.chart) ?
+                    '<div style="margin:10px 0;border:1px solid var(--border);border-radius:var(--r-md);overflow:hidden;background:var(--bg);">' +
+                    '<img src="' + data.chart + '" alt="' + (data.chartCaption || '') + '" style="width:100%;display:block;">' +
+                    '<div style="font-size:12px;line-height:1.6;color:var(--text-2);padding:8px 12px;">' + (data.chartCaption || '') + '</div></div>' : '';
+                return '<div style="margin-bottom:18px;">' +
+                    '<div style="font-size:14px;font-weight:800;color:var(--purple);margin-bottom:8px;padding-left:10px;border-left:3px solid var(--purple);">' + sec.title + '</div>' +
+                    lines + img + '</div>';
+            }).join('') + '</div>';
+    }
+
     body.innerHTML =
         '<div class="drawer-project-cover" style="' + data.gradient + '">' + data.icon + '</div>' +
         '<div class="drawer-project-title">' + data.title + '</div>' +
@@ -3268,20 +3154,20 @@ function openDrawer(projectId) {
         '<div class="drawer-tech-tags">' + techHTML + '</div>' +
         '</div>' + linksHTML +
 
-        '<div class="drawer-section">' +
-        '<div class="drawer-section-title">📖 项目背景</div>' +
-        '<p style="font-size:14px;line-height:1.8;color:var(--text-2);">' + data.background + '</p>' +
-        '</div>' + starHTML +
-
-        '<div class="drawer-section">' +
-        '<div class="drawer-section-title">📊 项目成果</div>' +
-        '<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">' + resultsHTML + '</div>' +
-        '</div>' +
-
-        '<div class="drawer-section">' +
-        '<div class="drawer-section-title">💡 项目总结</div>' +
-        '<p style="font-size:14px;line-height:1.8;color:var(--text-2);background:var(--bg);padding:16px;border-radius:var(--r-md);">' + data.outcome + '</p>' +
-        '</div>';
+        (sectionsHTML || (
+            '<div class="drawer-section">' +
+            '<div class="drawer-section-title">📖 项目背景</div>' +
+            '<p style="font-size:14px;line-height:1.8;color:var(--text-2);">' + data.background + '</p>' +
+            '</div>' + starHTML +
+            '<div class="drawer-section">' +
+            '<div class="drawer-section-title">📊 项目成果</div>' +
+            '<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">' + resultsHTML + '</div>' +
+            '</div>' +
+            '<div class="drawer-section">' +
+            '<div class="drawer-section-title">💡 项目总结</div>' +
+            '<p style="font-size:14px;line-height:1.8;color:var(--text-2);background:var(--bg);padding:16px;border-radius:var(--r-md);">' + data.outcome + '</p>' +
+            '</div>'
+        ));
 
     document.getElementById('drawerOverlay').classList.add('open');
     document.getElementById('projectDrawer').classList.add('open');
@@ -3477,9 +3363,6 @@ var RESUME_TEXT = [
     '   - 用户侧落地：撰写使用说明，收集反馈沉淀优化方向',
     '4. 山东鲁欣 - 质量监控实习生（2025.02—2025.05）',
     '   - 生产质量数据日报系统，发现湿度与缺陷率相关性(R>0.7)',
-    '5. 中建三局 - 数据分析/PM助理（2024.07—2024.09）',
-    '   - SQL/Tableau/Power BI 数据可视化，识别2项进度偏差',
-    '   - CPM关键路径法，成本控制在预算98%以内',
     '',
     '【项目经历】',
     '- LitKG Assistant（2026.08-2026.09）：基于知识图谱+GraphRAG的科研文献阅读助手，构建图谱增强RAG方案，落地BM25+向量混合检索、Triple三元组证据锚定抗幻觉机制，完成知识库增量更新与缓存优化，输出可视化仪表盘、交互图谱及离线Demo，实现产品落地',
