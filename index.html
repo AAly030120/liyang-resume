@@ -354,7 +354,7 @@
     .hero-label::before { content: '✦'; font-size: 10px; }
 
     .hero-name {
-        font-size: clamp(44px, 7vw, 72px);
+        font-size: clamp(38px, 5.6vw, 58px);
         font-weight: 900;
         letter-spacing: -2px;
         line-height: 1;
@@ -377,11 +377,11 @@
         margin-bottom: 24px;
     }
     .hero-meta {
-        margin: 16px 0 8px;
+        margin: 20px 0 22px;
         font-size: 15px; color: var(--text-2);
-        display: flex; flex-wrap: wrap;
+        display: flex; flex-direction: column; flex-wrap: wrap;
         justify-content: center;
-        gap: 10px 18px;
+        gap: 12px 18px;
     }
     .hero-meta strong { color: var(--text); font-weight: 800; font-size: 16px; }
     .hero-role-chip {
@@ -477,11 +477,11 @@
         grid-template-rows: auto auto;
         gap: 16px;
     }
-    .about-grid { display: flex; flex-direction: column; gap: 16px; }
+    .about-grid { display: flex; flex-direction: column; gap: 22px; }
     .about-block {
         background: var(--bg);
         border-radius: var(--r-md);
-        padding: 18px 20px;
+        padding: 22px 24px;
         border: 1px solid var(--border);
     }
     .about-block-title {
@@ -490,7 +490,9 @@
         text-transform: uppercase;
         letter-spacing: 0.6px;
     }
-    .about-block-text { font-size: 14px; color: var(--text-2); line-height: 1.75; }
+    .about-block-text { font-size: 16px; color: var(--text-2); line-height: 1.9; }
+    .hero-contact-line { color: #5A6472; font-weight: 600; letter-spacing: .3px; }
+    [data-theme="dark"] .hero-contact-line { color: #A9B4C2; }
     .bento-card {
         background: var(--bg-card);
         border-radius: var(--r-xl);
@@ -1019,6 +1021,10 @@
         font-size: 56px; margin-bottom: 24px;
         position: relative; overflow: hidden;
     }
+    .drawer-body table th, .drawer-body table td {
+        border: 1px solid var(--border); padding: 7px 9px; text-align: left; vertical-align: top;
+    }
+    .drawer-body table th { background: var(--bg); color: var(--text); font-weight: 700; }
     .drawer-project-title { font-size: 22px; font-weight: 800; margin-bottom: 8px; }
     .drawer-project-subtitle { font-size: 14px; color: var(--text-2); margin-bottom: 20px; line-height: 1.6; }
 
@@ -1735,8 +1741,8 @@
        ============================================= */
     /* —— V12: 首屏价值主张钩子 —— */
     .hero-hook {
-        display: block; width: fit-content; max-width: 100%; margin: 6px auto 8px;
-        padding: 9px 18px; border-radius: 999px; text-align: center; line-height: 1.7;
+        display: block; width: fit-content; max-width: 100%; margin: 16px auto 20px;
+        padding: 12px 22px; border-radius: 999px; text-align: center; line-height: 1.9;
         font-size: 14px; font-weight: 700; letter-spacing: .2px; color: #fff;
         background: linear-gradient(135deg, rgba(59,130,246,.16), rgba(139,92,246,.16));
         border: 1px solid rgba(99,102,241,.35);
@@ -1839,8 +1845,8 @@
     <ul class="nav-links" id="navLinks">
         <li><a href="javascript:;" data-tab="home" class="active">首页</a></li>
         <li><a href="javascript:;" data-tab="edu-work">教育与工作</a></li>
-        <li><a href="javascript:;" data-tab="skills-honors">技能与证书</a></li>
         <li><a href="javascript:;" data-tab="explore">学习与探索</a></li>
+        <li><a href="javascript:;" data-tab="skills-honors">技能与证书</a></li>
         <li><a href="javascript:;" data-tab="matcher">岗位匹配</a></li>
     </ul>
 
@@ -1877,12 +1883,13 @@
                 <h1 class="hero-name">李 阳</h1>
 
                 <div class="hero-roles">
-                    <span class="hero-role-chip">产品经理</span>
+                    <span class="hero-role-chip">产品经理实习生</span>
+                    <span class="hero-role-chip">产品实习生</span>
                 </div>
 
                 <div class="hero-meta">
                     <span>实习时间：<strong>最早到岗两周内 · 全勤 · 可持续6个月以上</strong></span>
-                    <span>联系方式：<strong>172-6761-7588 · llya3120@163.com · 深圳·广州</strong></span>
+                    <span class="hero-contact-line">172-6761-7588&nbsp;&nbsp;·&nbsp;&nbsp;llya3120@163.com&nbsp;&nbsp;·&nbsp;&nbsp;深圳·广州</span>
                 </div>
 
                 <div class="hero-hook">具备C端产业化产品· B端软硬件一体产品实习经验<br>掌握策略产品、会员增收、RAG、Agent的迭代与试点验证经验</div>
@@ -2073,103 +2080,7 @@
 
             </div>
         <div class="section-next-wrap">
-            <button class="section-next" onclick="switchTab('skills-honors')">查看技能与证书 <span class="arrow">→</span></button>
-        </div>
-    </section>
-
-    <!-- ======== 技能特长与证书 ======== -->
-    <section id="skills-honors" class="page">
-        <div class="container">
-            <div class="section-head" data-aos="fade-up">
-                <div class="section-head-tag">Skills & Honors</div>
-                <h2>技能特长与证书</h2>
-                <p>数据与产品双轮驱动的能力矩阵</p>
-            </div>
-
-            <!-- 技能雷达图 -->
-            <div class="radar-wrap" data-aos="fade-up">
-                <div class="radar-header">
-                    <div>
-                        <div class="radar-title">🎯 核心能力雷达图</div>
-                        <div class="radar-subtitle">基于实际项目经验与自我评估的综合能力分布</div>
-                    </div>
-                </div>
-                <div id="skillsRadar"></div>
-            </div>
-
-            <!-- 发光进度条熟练度 -->
-            <div class="skill-section" data-aos="fade-up">
-                <div class="skill-section-title"><span style="background:rgba(59,130,246,0.08);">🔧</span> 专业技能熟练度</div>
-                <div class="skill-bars-grid">
-                    <div class="skill-bar-card">
-                        <div class="skill-bar-header">
-                            <span class="skill-bar-name">产品思维（PRD 输出）</span>
-                            <span class="skill-bar-badge badge-master">精通</span>
-                        </div>
-                        <div class="skill-bar-track"><div class="skill-bar-fill blue glow" data-width="95"></div></div>
-                        <div class="skill-bar-detail">竞品调研 · 业务需求拆解 · PRD 输出 · 埋点设计 · 用户访谈 · 数据分析与 BadCase 归因迭代</div>
-                    </div>
-                    <div class="skill-bar-card">
-                        <div class="skill-bar-header">
-                            <span class="skill-bar-name">数据分析（Python/SQL）</span>
-                            <span class="skill-bar-badge badge-master">精通</span>
-                        </div>
-                        <div class="skill-bar-track"><div class="skill-bar-fill cyan glow" data-width="95"></div></div>
-                        <div class="skill-bar-detail">Python、MySQL、Tableau、Power BI、Excel 高级函数 · 可独立完成收益看板数据可视化分析</div>
-                    </div>
-                    <div class="skill-bar-card">
-                        <div class="skill-bar-header">
-                            <span class="skill-bar-name">AI 工作流与大模型</span>
-                            <span class="skill-bar-badge badge-master">精通</span>
-                        </div>
-                        <div class="skill-bar-track"><div class="skill-bar-fill purple glow" data-width="92"></div></div>
-                        <div class="skill-bar-detail">ChatGPT / Workbuddy / Trae / Cursor / Coze / Dify 低代码平台 · 大模型·RAG·Agent 原理 · 大模型评测 · BadCase 归因迭代 · Prompt 工程</div>
-                    </div>
-                    <div class="skill-bar-card">
-                        <div class="skill-bar-header">
-                            <span class="skill-bar-name">办公与可视化</span>
-                            <span class="skill-bar-badge badge-master">精通</span>
-                        </div>
-                        <div class="skill-bar-track"><div class="skill-bar-fill green glow" data-width="90"></div></div>
-                        <div class="skill-bar-detail">Excel 高级函数/透视表 · PowerPoint 商业演示 · Tableau/Power BI · 商业图表与汇报</div>
-                    </div>
-                    <div class="skill-bar-card">
-                        <div class="skill-bar-header">
-                            <span class="skill-bar-name">产品设计与原型</span>
-                            <span class="skill-bar-badge badge-proficient">熟练</span>
-                        </div>
-                        <div class="skill-bar-track"><div class="skill-bar-fill indigo glow" data-width="85"></div></div>
-                        <div class="skill-bar-detail">Figma / Xmind / draw.io · 埋点设计 · PRD / User Story · 用户访谈 · 问卷调研 · 竞品分析</div>
-                    </div>
-                    <div class="skill-bar-card">
-                        <div class="skill-bar-header">
-                            <span class="skill-bar-name">项目管理</span>
-                            <span class="skill-bar-badge badge-proficient">熟练</span>
-                        </div>
-                        <div class="skill-bar-track"><div class="skill-bar-fill orange glow" data-width="82"></div></div>
-                        <div class="skill-bar-detail">PMP 体系 · 甘特图/CPM · MS Project · 干系人管理</div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 荣誉证书 -->
-            <div class="skill-section" data-aos="fade-up">
-                <div class="skill-section-title"><span style="background:rgba(245,158,11,0.08);">🏆</span> 荣誉与证书</div>
-                <div class="honor-grid-v2">
-                    <div class="honor-card-v2"><span class="honor-emoji-v2">🏆</span><div class="honor-name-v2">国家奖学金</div><div class="honor-desc-v2">国家级 · 专业唯一</div><span class="honor-unique-badge">唯一获得者</span></div>
-                    <div class="honor-card-v2"><span class="honor-emoji-v2">🎖</span><div class="honor-name-v2">省政府奖学金</div><div class="honor-desc-v2">省级 · 专业唯二</div><span class="honor-unique-badge">唯二获得者</span></div>
-                    <div class="honor-card-v2"><span class="honor-emoji-v2">🌟</span><div class="honor-name-v2">市优秀大学生</div><div class="honor-desc-v2">市级 · 唯一</div><span class="honor-unique-badge">唯一获得者</span></div>
-                    <div class="honor-card-v2"><span class="honor-emoji-v2">🎓</span><div class="honor-name-v2">校长奖学金</div><div class="honor-desc-v2">校级 · 唯一</div><span class="honor-unique-badge">唯一获得者</span></div>
-                    <div class="honor-card-v2"><span class="honor-emoji-v2">📜</span><div class="honor-name-v2">推免保研</div><div class="honor-desc-v2">至华南理工大学</div></div>
-                    <div class="honor-card-v2"><span class="honor-emoji-v2">🏅</span><div class="honor-name-v2">市场调研大赛</div><div class="honor-desc-v2">全国三等奖</div></div>
-                    <div class="honor-card-v2"><span class="honor-emoji-v2">📄</span><div class="honor-name-v2">SCI 论文 × 2</div><div class="honor-desc-v2">"十四五"国家重点研发计划</div></div>
-                    <div class="honor-card-v2"><span class="honor-emoji-v2">💻</span><div class="honor-name-v2">软件著作权 × 1</div><div class="honor-desc-v2"> rainfall prediction system</div></div>
-                </div>
-            </div>
-
-        <div class="section-next-wrap">
             <button class="section-next" onclick="switchTab('explore')">查看学习与项目探索 <span class="arrow">→</span></button>
-        </div>
         </div>
     </section>
 
@@ -2400,6 +2311,102 @@
                     </div>
                 </div>
             </div>
+        <div class="section-next-wrap">
+            <button class="section-next" onclick="switchTab('skills-honors')">查看技能与证书 <span class="arrow">→</span></button>
+        </div>
+        </div>
+    </section>
+
+    <!-- ======== 技能特长与证书 ======== -->
+    <section id="skills-honors" class="page">
+        <div class="container">
+            <div class="section-head" data-aos="fade-up">
+                <div class="section-head-tag">Skills & Honors</div>
+                <h2>技能特长与证书</h2>
+                <p>数据与产品双轮驱动的能力矩阵</p>
+            </div>
+
+            <!-- 技能雷达图 -->
+            <div class="radar-wrap" data-aos="fade-up">
+                <div class="radar-header">
+                    <div>
+                        <div class="radar-title">🎯 核心能力雷达图</div>
+                        <div class="radar-subtitle">基于实际项目经验与自我评估的综合能力分布</div>
+                    </div>
+                </div>
+                <div id="skillsRadar"></div>
+            </div>
+
+            <!-- 发光进度条熟练度 -->
+            <div class="skill-section" data-aos="fade-up">
+                <div class="skill-section-title"><span style="background:rgba(59,130,246,0.08);">🔧</span> 专业技能熟练度</div>
+                <div class="skill-bars-grid">
+                    <div class="skill-bar-card">
+                        <div class="skill-bar-header">
+                            <span class="skill-bar-name">产品思维（PRD 输出）</span>
+                            <span class="skill-bar-badge badge-master">精通</span>
+                        </div>
+                        <div class="skill-bar-track"><div class="skill-bar-fill blue glow" data-width="95"></div></div>
+                        <div class="skill-bar-detail">竞品调研 · 业务需求拆解 · PRD 输出 · 埋点设计 · 用户访谈 · 数据分析与 BadCase 归因迭代</div>
+                    </div>
+                    <div class="skill-bar-card">
+                        <div class="skill-bar-header">
+                            <span class="skill-bar-name">数据分析（Python/SQL）</span>
+                            <span class="skill-bar-badge badge-master">精通</span>
+                        </div>
+                        <div class="skill-bar-track"><div class="skill-bar-fill cyan glow" data-width="95"></div></div>
+                        <div class="skill-bar-detail">Python、MySQL、Tableau、Power BI、Excel 高级函数 · 可独立完成收益看板数据可视化分析</div>
+                    </div>
+                    <div class="skill-bar-card">
+                        <div class="skill-bar-header">
+                            <span class="skill-bar-name">AI 工作流与大模型</span>
+                            <span class="skill-bar-badge badge-master">精通</span>
+                        </div>
+                        <div class="skill-bar-track"><div class="skill-bar-fill purple glow" data-width="92"></div></div>
+                        <div class="skill-bar-detail">ChatGPT / Workbuddy / Trae / Cursor / Coze / Dify 低代码平台 · 大模型·RAG·Agent 原理 · 大模型评测 · BadCase 归因迭代 · Prompt 工程</div>
+                    </div>
+                    <div class="skill-bar-card">
+                        <div class="skill-bar-header">
+                            <span class="skill-bar-name">办公与可视化</span>
+                            <span class="skill-bar-badge badge-master">精通</span>
+                        </div>
+                        <div class="skill-bar-track"><div class="skill-bar-fill green glow" data-width="90"></div></div>
+                        <div class="skill-bar-detail">Excel 高级函数/透视表 · PowerPoint 商业演示 · Tableau/Power BI · 商业图表与汇报</div>
+                    </div>
+                    <div class="skill-bar-card">
+                        <div class="skill-bar-header">
+                            <span class="skill-bar-name">产品设计与原型</span>
+                            <span class="skill-bar-badge badge-proficient">熟练</span>
+                        </div>
+                        <div class="skill-bar-track"><div class="skill-bar-fill indigo glow" data-width="85"></div></div>
+                        <div class="skill-bar-detail">Figma / Xmind / draw.io · 埋点设计 · PRD / User Story · 用户访谈 · 问卷调研 · 竞品分析</div>
+                    </div>
+                    <div class="skill-bar-card">
+                        <div class="skill-bar-header">
+                            <span class="skill-bar-name">项目管理</span>
+                            <span class="skill-bar-badge badge-proficient">熟练</span>
+                        </div>
+                        <div class="skill-bar-track"><div class="skill-bar-fill orange glow" data-width="82"></div></div>
+                        <div class="skill-bar-detail">PMP 体系 · 甘特图/CPM · MS Project · 干系人管理</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 荣誉证书 -->
+            <div class="skill-section" data-aos="fade-up">
+                <div class="skill-section-title"><span style="background:rgba(245,158,11,0.08);">🏆</span> 荣誉与证书</div>
+                <div class="honor-grid-v2">
+                    <div class="honor-card-v2"><span class="honor-emoji-v2">🏆</span><div class="honor-name-v2">国家奖学金</div><div class="honor-desc-v2">国家级 · 专业唯一</div><span class="honor-unique-badge">唯一获得者</span></div>
+                    <div class="honor-card-v2"><span class="honor-emoji-v2">🎖</span><div class="honor-name-v2">省政府奖学金</div><div class="honor-desc-v2">省级 · 专业唯二</div><span class="honor-unique-badge">唯二获得者</span></div>
+                    <div class="honor-card-v2"><span class="honor-emoji-v2">🌟</span><div class="honor-name-v2">市优秀大学生</div><div class="honor-desc-v2">市级 · 唯一</div><span class="honor-unique-badge">唯一获得者</span></div>
+                    <div class="honor-card-v2"><span class="honor-emoji-v2">🎓</span><div class="honor-name-v2">校长奖学金</div><div class="honor-desc-v2">校级 · 唯一</div><span class="honor-unique-badge">唯一获得者</span></div>
+                    <div class="honor-card-v2"><span class="honor-emoji-v2">📜</span><div class="honor-name-v2">推免保研</div><div class="honor-desc-v2">至华南理工大学</div></div>
+                    <div class="honor-card-v2"><span class="honor-emoji-v2">🏅</span><div class="honor-name-v2">市场调研大赛</div><div class="honor-desc-v2">全国三等奖</div></div>
+                    <div class="honor-card-v2"><span class="honor-emoji-v2">📄</span><div class="honor-name-v2">SCI 论文 × 2</div><div class="honor-desc-v2">"十四五"国家重点研发计划</div></div>
+                    <div class="honor-card-v2"><span class="honor-emoji-v2">💻</span><div class="honor-name-v2">软件著作权 × 1</div><div class="honor-desc-v2"> rainfall prediction system</div></div>
+                </div>
+            </div>
+
         <div class="section-next-wrap">
             <button class="section-next" onclick="switchTab('matcher')">体验 AI 岗位匹配器 <span class="arrow">→</span></button>
         </div>
@@ -2798,7 +2805,7 @@ function initRadarChart() {
                 fontSize: small ? 13 : 17,
                 fontWeight: 600,
                 formatter: function(value) {
-                    return (value === '数据分析' || value === '产品思维') ? '{a|' + value + '}' : value;
+                    return (value === '数据分析' || value === '产品思维' || value === '产品设计') ? '{a|' + value + '}' : value;
                 },
                 rich: {
                     a: { color: '#F59E0B', fontWeight: 800, fontSize: small ? 13 : 16 }
@@ -2819,7 +2826,7 @@ function initRadarChart() {
                 lineStyle: { color: '#3B82F6', width: small ? 1.5 : 2 },
                 itemStyle: { color: '#3B82F6' }
             }, {
-                value: [90, 96, 93, 90, 72, 95],
+                value: [90, 96, 93, 90, 93, 95],
                 name: '兴趣方向',
                 areaStyle: { color: 'rgba(139,92,246,0.10)' },
                 lineStyle: { color: '#8B5CF6', width: small ? 1.5 : 2, type: 'dashed' },
@@ -3121,27 +3128,43 @@ function openDrawer(projectId) {
             '</div>';
     }
 
-    // 原文档五框架结构（keynote—背景与核心问题—目标与策略—需求详情—结果与收益）
+    // 原文档五框架结构：keynote—背景与核心问题—目标与策略—需求详情—结果与收益
+    // 表格行（含 ｜ ）按原文档表格样式渲染，其余为段落
     var sectionsHTML = '';
     if (data.sections) {
-        sectionsHTML = '<div class="drawer-section"><div class="drawer-section-title">📑 原文档项目详解</div>' +
-            data.sections.map(function(sec) {
-                var lines = sec.lines.map(function(line) {
-                    return '<p style="font-size:13px;line-height:1.8;color:var(--text-2);margin:0 0 7px;">' + line + '</p>';
+        sectionsHTML = data.sections.map(function(sec) {
+            var body = '';
+            var buf = [];
+            function flushTable() {
+                if (!buf.length) return;
+                var cells = buf[0].split('｜');
+                var head = '<tr>' + cells.map(function(c) { return '<th>' + c.trim() + '</th>'; }).join('') + '</tr>';
+                var rows = buf.slice(1).map(function(line) {
+                    var parts = line.split('｜');
+                    return '<tr>' + parts.map(function(c) { return '<td>' + c.trim() + '</td>'; }).join('') + '</tr>';
                 }).join('');
-                var img = (sec.title === '需求详情' && data.chart) ?
-                    '<div style="margin:10px 0;border:1px solid var(--border);border-radius:var(--r-md);overflow:hidden;background:var(--bg);">' +
-                    '<img src="' + data.chart + '" alt="' + (data.chartCaption || '') + '" style="width:100%;display:block;">' +
-                    '<div style="font-size:12px;line-height:1.6;color:var(--text-2);padding:8px 12px;">' + (data.chartCaption || '') + '</div></div>' : '';
-                return '<div style="margin-bottom:18px;">' +
-                    '<div style="font-size:14px;font-weight:800;color:var(--purple);margin-bottom:8px;padding-left:10px;border-left:3px solid var(--purple);">' + sec.title + '</div>' +
-                    lines + img + '</div>';
-            }).join('') + '</div>';
+                body += '<div style="overflow-x:auto;margin:10px 0;"><table style="width:100%;border-collapse:collapse;font-size:12px;line-height:1.65;color:var(--text-2);">' +
+                    '<thead>' + head + '</thead><tbody>' + rows + '</tbody></table></div>';
+                buf = [];
+            }
+            sec.lines.forEach(function(line) {
+                if (line.indexOf('｜') >= 0) { buf.push(line); return; }
+                flushTable();
+                body += '<p style="font-size:13px;line-height:1.8;color:var(--text-2);margin:0 0 7px;">' + line + '</p>';
+            });
+            flushTable();
+            var img = (sec.title === '需求详情' && data.chart) ?
+                '<div style="margin:10px 0;border:1px solid var(--border);border-radius:var(--r-md);overflow:hidden;background:var(--bg);">' +
+                '<img src="' + data.chart + '" alt="' + (data.chartCaption || '') + '" style="width:100%;display:block;">' +
+                '<div style="font-size:12px;line-height:1.6;color:var(--text-2);padding:8px 12px;">' + (data.chartCaption || '') + '</div></div>' : '';
+            return '<div style="margin-bottom:18px;">' +
+                '<div style="font-size:14px;font-weight:800;color:var(--purple);margin-bottom:8px;padding-left:10px;border-left:3px solid var(--purple);">' + sec.title + '</div>' +
+                body + img + '</div>';
+        }).join('');
     }
 
     body.innerHTML =
-        '<div class="drawer-project-cover" style="' + data.gradient + '">' + data.icon + '</div>' +
-        '<div class="drawer-project-title">' + data.title + '</div>' +
+        '<div class="drawer-project-title" style="margin-top:8px;">' + data.title + '</div>' +
         '<div class="drawer-project-subtitle">' + data.subtitle + '</div>' +
 
         '<div class="drawer-section">' +
