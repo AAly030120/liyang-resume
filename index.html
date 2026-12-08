@@ -1733,8 +1733,8 @@
        ============================================= */
     /* —— V12: 首屏价值主张钩子 —— */
     .hero-hook {
-        display: block; width: fit-content; margin: 6px auto 8px;
-        padding: 9px 18px; border-radius: 999px;
+        display: block; width: fit-content; max-width: 100%; margin: 6px 0 8px;
+        padding: 9px 18px; border-radius: 14px; text-align: left; line-height: 1.7;
         font-size: 14px; font-weight: 700; letter-spacing: .2px; color: #fff;
         background: linear-gradient(135deg, rgba(59,130,246,.16), rgba(139,92,246,.16));
         border: 1px solid rgba(99,102,241,.35);
@@ -1947,7 +1947,7 @@
                     <div class="about-grid">
                         <div class="about-block" style="border-left:4px solid var(--blue);">
                             <div class="about-block-title" style="color:var(--text);">产品工具</div>
-                            <p class="about-block-text"><span class="about-highlight">Figma、Xmind、Prd、draw.io 泳道图、埋点设计</span>、用户访谈、问卷调研、竞品分析、跨部门沟通</p>
+                            <p class="about-block-text"><span class="about-highlight">Figma、Xmind、PRD、draw.io 泳道图、埋点设计</span>、用户访谈、问卷调研、竞品分析、跨部门沟通</p>
                         </div>
                         <div class="about-block" style="border-left:4px solid var(--green);">
                             <div class="about-block-title" style="color:var(--text);">数据分析</div>
@@ -2025,7 +2025,7 @@
                     <div class="tl-dot-col"><div class="tl-dot" style="background:var(--indigo);box-shadow:0 0 0 2px var(--indigo);"></div></div>
                     <div class="tl-card indigo">
                         <div class="tl-title">产品实习生</div>
-                        <div class="tl-org">广电运通集团股份有限公司 <span class="tl-org-tag">AI 产品</span></div>
+                        <div class="tl-org">广电运通集团股份有限公司 <span class="tl-org-tag">AI 产品</span><span class="tl-org-tag">软硬件一体产品</span></div>
                         <ul class="tl-list">
                             <li><strong>项目背景：</strong>面向金融场景制订网点 AI 机器人解决方案，覆盖迎宾分流、用户交互中业务咨询与业务办理等功能需求。</li>
                             <li class="ai-bullet"><strong style="color:var(--indigo);">B 端银行需求拆解与研发对齐：</strong>梳理行方网点<span class="ai-highlight">业务诉求</span>，区分基线与定制需求，参与多轮<span class="ai-highlight">需求评审</span>；将行方业务语言转化为 <span class="ai-highlight">可落地PRD</span>，开发阶段持续澄清业务歧义，对齐<span class="ai-highlight">业务—产品—研发三方认知</span>。</li>
@@ -2234,9 +2234,11 @@
 
                     <div class="explore-tab-panel active" id="panel-reading">
                         <ul class="explore-list">
-                            <li><div class="explore-dot" style="background:var(--blue);"></div><div><div class="explore-item-title">《启示录：打造用户喜爱的产品》</div><div class="explore-item-desc">产品管理经典，反复研读需求优先级排序、用户洞察与 MVP 验证部分，训练产品基本功</div></div></li>
-                            <li><div class="explore-dot" style="background:var(--green);"></div><div><div class="explore-item-title">《AI 产品方法论》</div><div class="explore-item-desc">聚焦 LLM 产品化路径、提示工程与效果评测，学习如何把大模型能力转化为可交付的产品功能</div></div></li>
-                            <li><div class="explore-dot" style="background:var(--purple);"></div><div><div class="explore-item-title">《RAG 实战：大模型应用开发》</div><div class="explore-item-desc">系统学习 RAG 检索增强生成、向量数据库、语义切分与效果优化，跟进行业最新 HyDE / CRAG 等方案</div></div></li>
+                            <li><div class="explore-dot" style="background:var(--blue);"></div><div><div class="explore-item-title">《产品思维》</div><div class="explore-item-desc">建立以用户价值为中心的判断框架，从需求洞察、方案取舍到效果验证，训练产品决策的基本功</div></div></li>
+                            <li><div class="explore-dot" style="background:var(--green);"></div><div><div class="explore-item-title">《思维结构化》</div><div class="explore-item-desc">用结构化方式拆解复杂问题，MECE 分类、逻辑树与金字塔原理，把模糊问题转化为可执行的分析路径</div></div></li>
+                            <li><div class="explore-dot" style="background:var(--purple);"></div><div><div class="explore-item-title">《用户体验要素》</div><div class="explore-item-desc">战略层、范围层、结构层、框架层、表现层五层模型，系统理解用户体验的分层设计与决策顺序</div></div></li>
+                            <li><div class="explore-dot" style="background:var(--orange);"></div><div><div class="explore-item-title">《用户体验设计指南》</div><div class="explore-item-desc">聚焦交互与界面设计的可操作方法，用于评估信息架构、操作路径与反馈设计对体验的影响</div></div></li>
+                            <li><div class="explore-dot" style="background:var(--red);"></div><div><div class="explore-item-title">《底层逻辑》</div><div class="explore-item-desc">从事物底层规律出发理解商业与协作中的判断标准，建立可迁移的分析与决策框架</div></div></li>
                         </ul>
                     </div>
                     <div class="explore-tab-panel" id="panel-methods">
@@ -2244,6 +2246,11 @@
                             <li><div class="explore-dot" style="background:var(--orange);"></div><div><div class="explore-item-title">双钻模型</div><div class="explore-item-desc">Discover → Define → Develop → Deliver 四阶段产品创新框架</div></div></li>
                             <li><div class="explore-dot" style="background:var(--blue);"></div><div><div class="explore-item-title">AARRR 漏斗</div><div class="explore-item-desc">获取-激活-留存-收入-推荐，全生命周期用户增长模型</div></div></li>
                             <li><div class="explore-dot" style="background:var(--green);"></div><div><div class="explore-item-title">HEART 框架</div><div class="explore-item-desc">Google 用户体验衡量框架：愉悦度-参与度-采用率-留存率-任务完成率</div></div></li>
+                            <li><div class="explore-dot" style="background:var(--purple);"></div><div><div class="explore-item-title">会员收入因子拆解</div><div class="explore-item-desc">DAU × 转化率 × ARPU × 付费次数：把业务目标拆成可干预因子，定位问题、设计策略并分开看实验与扩量口径</div></div></li>
+                            <li><div class="explore-dot" style="background:var(--indigo);"></div><div><div class="explore-item-title">用户分层与差异化定价</div><div class="explore-item-desc">按生命周期 × 使用场景识别高意愿与低需求人群，高意愿收回无效补贴、低需求保留缓冲，从无差别补贴到按需求分层出价</div></div></li>
+                            <li><div class="explore-dot" style="background:var(--red);"></div><div><div class="explore-item-title">漏斗拆解与 BadCase 归因</div><div class="explore-item-desc">从曝光→点击→支付→续费逐层定位流失，结合 BadCase 结构化归类找到可验证的关键节点</div></div></li>
+                            <li><div class="explore-dot" style="background:var(--orange);"></div><div><div class="explore-item-title">A/B 实验与收益口径</div><div class="explore-item-desc">实验期与扩量期分开标注，收益指标与体验/合规指标同时观测，避免只盯单一转化率而误判策略效果</div></div></li>
+                            <li><div class="explore-dot" style="background:var(--blue);"></div><div><div class="explore-item-title">生命周期分层运营</div><div class="explore-item-desc">按活跃、付费、流失阶段划分人群，匹配不同触达时机与权益组合，形成「测试-归因-需求-复测」的迭代闭环</div></div></li>
                         </ul>
                     </div>
                     <div class="explore-tab-panel" id="panel-mindset">
@@ -2266,7 +2273,7 @@
                             <div class="project-cover"><img src="ks-renewal.jpg" alt="竞品续费管理入口层级对比" onerror="this.style.display='none'"><div class="project-cover-icon">🔁</div></div>
                             <div class="project-body">
                                 <div class="project-title">续费管理与路径优化</div>
-                                <div class="project-desc">快影会员 · 转化率 · 平台侧弱化取消链路 + 用户侧 push 触达与会员价值强化，构成「少取消 + 强召回」闭环</div>
+                                <div class="project-desc">快影会员 · 转化率 · 平台侧弱化取消链路 + 用户侧改造续费提示、push 触达与积分/红包/体验会员权益刺激，构成「少取消 + 多召回」闭环</div>
                                 <div class="project-metrics"><span>会员收入 +1.237%</span><span>续费率 +2.946%</span><span>临期召回 +11%</span></div>
                                 <div class="project-tags"><span class="project-tag">商业化策略</span><span class="project-tag">AB 实验</span><span class="project-tag">续费链路</span><span class="project-tag">用户分层</span></div>
                                 <div class="project-links"><a class="project-link">查看详情 →</a></div>
@@ -2278,7 +2285,7 @@
                             <div class="project-cover"><img src="ks-bidding.jpg" alt="回购用户转化率与 ARPU 矩阵" onerror="this.style.display='none'"><div class="project-cover-icon">💰</div></div>
                             <div class="project-body">
                                 <div class="project-title">用户分层出价优化</div>
-                                <div class="project-desc">快影会员 · ARPU · 高需求溢价用户收回无效补贴、低需求用户分层补贴，从「无差别补贴」到「按需求分层出价」</div>
+                                <div class="project-desc">快影会员 · ARPU · 首月与次月价差过大、无差别补贴培养价格敏感；从生命周期与场景切入，高溢价用户收回补贴、低需求用户保留优惠与分段扣费</div>
                                 <div class="project-metrics"><span>约 20%+ 回购人群撬动收益</span><span>+0.5/+1/+2 元阶梯抬价</span><span>上限 18 元</span></div>
                                 <div class="project-tags"><span class="project-tag">生命周期</span><span class="project-tag">分层出价</span><span class="project-tag">补贴优化</span><span class="project-tag">阶梯抬价</span></div>
                                 <div class="project-links"><a class="project-link">查看详情 →</a></div>
@@ -2290,7 +2297,7 @@
                             <div class="project-cover"><img src="ks-growth.jpg" alt="会员成长金字塔模型" onerror="this.style.display='none'"><div class="project-cover-icon">🌱</div></div>
                             <div class="project-body">
                                 <div class="project-title">会员价值透传与成长体系</div>
-                                <div class="project-desc">快影会员 · 付费次数 · 高流量场景透传「会员价值-会员有什么」，付费权益打卡 + 即时奖励沉淀成长值体系</div>
+                                <div class="project-desc">快影会员 · 付费次数 · 按生命周期与创作旅程梳理价值优化点，MVP 透传会员功能价值 + 打卡即时奖励，沉淀长期成长值体系</div>
                                 <div class="project-metrics"><span>次日签约留存 +3.3%</span><span>3 日 +3.2%</span><span>7 日 +3.5%</span></div>
                                 <div class="project-tags"><span class="project-tag">权益地图</span><span class="project-tag">成长体系</span><span class="project-tag">价值透传</span><span class="project-tag">打卡激励</span></div>
                                 <div class="project-links"><a class="project-link">查看详情 →</a></div>
@@ -2302,7 +2309,7 @@
                             <div class="project-cover"><img src="ks-payment.jpg" alt="支付成功页价值表达改造" onerror="this.style.display='none'"><div class="project-cover-icon">📲</div></div>
                             <div class="project-body">
                                 <div class="project-title">会员触达与支付链路优化</div>
-                                <div class="project-desc">快影会员 · 付费次数 · 购前价值透传建立动机、购中待支付提醒减少流失、购后强化权益到账</div>
+                                <div class="project-desc">快影会员 · 付费次数 · 围绕支付全旅程：购前价格优惠建立动机、购中待支付提醒减少流失、购后价值透传与 push 强化权益到账</div>
                                 <div class="project-metrics"><span>会员 DAU +0.58%</span><span>导出设备 +0.88%</span><span>提醒 10→20 分钟</span></div>
                                 <div class="project-tags"><span class="project-tag">push 触达</span><span class="project-tag">支付链路</span><span class="project-tag">半屏改造</span><span class="project-tag">体验优化</span></div>
                                 <div class="project-links"><a class="project-link">查看详情 →</a></div>
@@ -2970,7 +2977,7 @@ var PROJECT_DATA = {
             { label: '项目周期', value: '3 个月' }
         ],
         tech: ['商业化策略', 'AB 实验', '续费链路', 'push 触达', '权益刺激'],
-        background: '针对临期用户取消续费率高的问题，「平台侧」弱化取消链路、增加取消成本；「用户侧」改造续费提示、新增 push 触达并强化会员价值，把「即将流失」转成「续费决策」。两侧共同构成「少取消 + 强召回」的续费转化闭环。',
+        background: '针对临期用户取消续费率高的问题，平台侧弱化取消链路、增加取消续费成本；用户侧改造续费提示、新增 push 触达并叠加积分/红包/体验会员等权益刺激，把「即将流失」转成「续费决策」。两侧共同构成「少取消 + 多召回」的续费转化闭环。',
         results: [
             { label: '一期会员收入', value: '+1.237%' },
             { label: '一期续费率', value: '+2.946%' },
@@ -3024,7 +3031,7 @@ var PROJECT_DATA = {
             { label: '项目周期', value: '3 个月' }
         ],
         tech: ['权益地图', '价值透传', '成长体系', '打卡激励', '任务体系'],
-        background: '会员供给增加，但价值感知没有同步增加；转成会员后缺少「会员有什么、会员帮你完成了什么」的表达，续费仍主要依赖价格判断。项目基于用户生命周期和创作旅程，在高流量场景透传「会员价值 - 会员有什么」，并以付费权益创作打卡 + 即时奖励，把有效行为沉淀为长期成长值体系。',
+        background: '基于用户生命周期和创作旅程，按用户分层梳理创作前、中、后的会员价值优化点：MVP 先在高流量场景透传「会员功能价值」，再通过付费权益创作打卡与即时奖励，让用户感知「会员帮我完成了什么」；最后把有效的活跃和权益使用行为沉淀为长期成长值体系，用等级、差异化权益、月度福利和升降级机制持续激励。',
         results: [
             { label: '次日签约留存', value: '+3.3%' },
             { label: '3 日签约留存', value: '+3.2%' },
@@ -3051,7 +3058,7 @@ var PROJECT_DATA = {
             { label: '项目周期', value: '3 个月' }
         ],
         tech: ['push 触达', '待支付提醒', '价值透传', '支付链路', '体验优化'],
-        background: '会员转化链路过去偏重「让用户立即买」，缺少活跃、创作和支付后的正向行为引导。项目围绕支付全旅程做工：「购前」页面价值透传建立动机，「购中」待支付订单提醒减少流失，「购后」强化权益到账，平衡「转化率 vs 价值感知」，同时提升支付转化与付费次数。',
+        background: '会员转化链路过去偏重「让用户立即买」，缺少活跃、创作和支付后的正向行为引导。项目围绕支付全旅程做工：「购前」价格优惠建立动机，「购中」用待支付订单提醒减少流失，优化半屏/全屏承接与收银台体验，「购后」用页面价值透传和 push强化权益到账，最终同时提升支付转化与付费次数。',
         results: [
             { label: '会员 DAU', value: '+0.58%（+2132/日）' },
             { label: '导出设备', value: '+0.88%（+2058/日）' },
@@ -3482,7 +3489,7 @@ var RESUME_TEXT = [
     '',
     '【技能】',
     '- 数据分析：Python、MySQL、Tableau、Power BI、Excel高级函数，可独立完成收益看板数据可视化分析',
-    '- 产品工具：Figma、Xmind、Prd、draw.io泳道图、埋点设计、用户访谈、问卷调研、竞品分析、跨部门沟通',
+    '- 产品工具：Figma、Xmind、PRD、draw.io泳道图、埋点设计、用户访谈、问卷调研、竞品分析、跨部门沟通',
     '- AI大模型：ChatGPT/Workbuddy/Trae/Cursor/Coze/Dify低代码平台；大模型/RAG/Agent智能体原理；大模型评测、BadCase归因迭代、Prompt设计能力',
     '- 管理：PMP、甘特图、CPM、MS Project、干系人管理',
     '',
