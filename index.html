@@ -1767,13 +1767,13 @@
     .hero-hook {
         display: block; width: fit-content; max-width: 100%; margin: 16px auto 20px;
         padding: 12px 22px; border-radius: 999px; text-align: center; line-height: 1.9;
-        font-size: 14px; font-weight: 700; letter-spacing: .2px; color: #fff;
-        background: linear-gradient(135deg, #2563EB, #7C3AED);
-        border: 1px solid rgba(255,255,255,.25);
-        box-shadow: 0 4px 14px rgba(79,70,229,.28);
+        font-size: 14px; font-weight: 700; letter-spacing: .2px; color: #4F46E5;
+        background: linear-gradient(135deg, rgba(99,102,241,.10), rgba(139,92,246,.14));
+        border: 1px solid rgba(99,102,241,.28);
+        box-shadow: 0 2px 10px rgba(79,70,229,.10);
         backdrop-filter: blur(4px);
     }
-    [data-theme="dark"] .hero-hook { color: #fff; }
+    [data-theme="dark"] .hero-hook { color: #A5B4FC; }
 
     /* —— V12: 项目卡片 hover 预览浮层 —— */
     .project-hover {
@@ -1981,7 +1981,7 @@
 
                 <div class="bento-card bento-w2" data-aos="fade-up" data-aos-delay="240">
                     <div class="bento-badge" style="background:rgba(245,158,11,0.1);color:#B45309;">实习</div>
-                    <div class="bento-stat-num" style="background:linear-gradient(135deg,#F59E0B,#D97706);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">6</div>
+                    <div class="bento-stat-num" style="background:linear-gradient(135deg,#F59E0B,#D97706);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">5</div>
                     <div class="bento-stat-label">产品/AI 实习</div>
                     <div class="bento-stat-sub">快手 · 广电运通 · 智能交通 · 中建 · 鲁欣</div>
                 </div>
@@ -2007,22 +2007,6 @@
             <h3 style="font-size:20px;font-weight:800;margin-bottom:32px;display:flex;align-items:center;gap:10px;" data-aos="fade-up">💼 实习经历</h3>
             <div class="timeline-wrap" data-aos="fade-up">
                 <div class="timeline-line"></div>
-
-                <!-- 快手科技 策略产品实习生（搜推策略，最新） -->
-                <div class="tl-item">
-                    <div class="tl-date-col"><div class="tl-date-text">2026.12<br>—<br>2027.02</div></div>
-                    <div class="tl-dot-col"><div class="tl-dot" style="background:var(--pink);box-shadow:0 0 0 2px var(--pink);"></div></div>
-                    <div class="tl-card purple">
-                        <div class="tl-title">策略产品实习生（搜推策略）</div>
-                        <div class="tl-org">快手科技 · 快影素材与模板 <span class="tl-org-tag">搜推策略 / 商业化转化</span></div>
-                        <ul class="tl-list">
-                            <li><strong style="color:var(--purple);">项目背景：</strong>负责快影素材与模板的搜推策略优化，围绕「模板页→详情页→导出」主链路与搜索场景，用新手引导、按钮动效、热搜词和付费合集缩短转化路径。</li>
-                            <li class="ai-bullet"><strong style="color:var(--purple);">转化链路优化：</strong>新低回用户手势引导与「大家都在用」热榜横条，缩短模板页到详情页的首节点路径；<span class="ai-highlight">付费模板按钮 4 种动效 AB</span>，付费模板 ctr +5%、增量约 930 元/天。</li>
-                            <li class="ai-bullet"><strong style="color:var(--purple);">付费合集与热搜词：</strong>模板搜新增「🔥模板优选」合集（3/5/8 个 AB，exp 收入相对 base <span class="ai-highlight">+7.0%</span>）；feed 外流复用运营位、内流每 15 条插合集卡，热搜词字体放大 + 飙升 icon。</li>
-                            <li class="ai-bullet"><strong style="color:var(--purple);">收益验证：</strong>高热模板透出带来<span class="ai-highlight">模板导出设备 +0.32%、发布 +0.37%</span>；热搜词优化在 delta 搜索框 uvctr 5% 时，素材约 1035 元、模板约 4560 元。</li>
-                        </ul>
-                    </div>
-                </div>
 
                 <!-- 快手科技 商业化策略产品实习生（最新） -->
                 <div class="tl-item">
@@ -2198,7 +2182,7 @@
                     <div class="projects-grid">
                         <!-- 快影会员商业化策略项目（快手实习，置顶） -->
                         <div class="project-card" data-project="project7">
-                            <div class="project-cover"><img src="ks1-detail.png" alt="个人中心会员入口改造" onerror="this.style.display='none'"></div>
+                            <div class="project-cover"><img src="ks1-detail.png" alt="个人中心会员入口改造" onerror="this.style.display='none'"><div class="project-cover-icon">🔁</div></div>
                             <div class="project-body">
                                 <div class="project-title">续费管理与路径优化</div>
                                 <div class="project-desc">快影会员 · 转化率 · 平台侧弱化取消链路 + 用户侧改造续费提示、push 触达与积分/红包/体验会员权益刺激，构成「少取消 + 多召回」闭环</div>
@@ -2210,7 +2194,7 @@
                         </div>
 
                         <div class="project-card" data-project="project8">
-                            <div class="project-cover"><img src="ks2-detail.png" alt="回购转化与ARPU矩阵" onerror="this.style.display='none'"></div>
+                            <div class="project-cover"><img src="ks2-detail.png" alt="回购转化与ARPU矩阵" onerror="this.style.display='none'"><div class="project-cover-icon">💰</div></div>
                             <div class="project-body">
                                 <div class="project-title">用户分层出价优化</div>
                                 <div class="project-desc">快影会员 · ARPU · 首月与次月价差过大、无差别补贴培养价格敏感；从生命周期与场景切入，高溢价用户收回补贴、低需求用户保留优惠与分段扣费</div>
@@ -2222,7 +2206,7 @@
                         </div>
 
                         <div class="project-card" data-project="project9">
-                            <div class="project-cover"><img src="ks3-detail.png" alt="支付成功页价值表达" onerror="this.style.display='none'"></div>
+                            <div class="project-cover"><img src="ks3-detail.png" alt="支付成功页价值表达" onerror="this.style.display='none'"><div class="project-cover-icon">🌱</div></div>
                             <div class="project-body">
                                 <div class="project-title">会员价值透传与成长体系</div>
                                 <div class="project-desc">快影会员 · 付费次数 · 按生命周期与创作旅程梳理价值优化点，MVP 透传会员功能价值 + 打卡即时奖励，沉淀长期成长值体系</div>
@@ -2234,7 +2218,7 @@
                         </div>
 
                         <div class="project-card" data-project="project10">
-                            <div class="project-cover"><img src="ks4-detail.png" alt="挽留弹窗链路优化" onerror="this.style.display='none'"></div>
+                            <div class="project-cover"><img src="ks4-detail.png" alt="挽留弹窗链路优化" onerror="this.style.display='none'"><div class="project-cover-icon">📲</div></div>
                             <div class="project-body">
                                 <div class="project-title">会员触达与支付链路优化</div>
                                 <div class="project-desc">快影会员 · 付费次数 · 围绕支付全旅程：购前价格优惠建立动机、购中待支付提醒减少流失、购后价值透传与 push 强化权益到账</div>
@@ -3805,6 +3789,16 @@ function init() {
     });
 }
 
+
+/* 页面加载后后台预加载所有项目图片，打开抽屉时即时显示 */
+(function preloadProjectImages() {
+    var imgs = ['doc4_image1.png','doc4_image10.png','doc4_image11.png','doc4_image12.png','doc4_image13.png','doc4_image14.png','doc4_image15.png','doc4_image16.png','doc4_image17.png','doc4_image2.png','doc4_image26.png','doc4_image27.png','doc4_image28.png','doc4_image29.png','doc4_image3.png','doc4_image30.png','doc4_image31.png','doc4_image32.png','doc4_image33.png','doc4_image34.png','doc4_image4.png','doc4_image5.png','doc4_image6.png','doc4_image7.png','doc4_image8.png','doc4_image9.png'];
+    function start() {
+        imgs.forEach(function(n) { var im = new Image(); im.src = 'doc4_' + n; });
+    }
+    if (window.requestIdleCallback) window.requestIdleCallback(start, { timeout: 2500 });
+    else setTimeout(start, 600);
+})();
 if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', init);
 } else {
